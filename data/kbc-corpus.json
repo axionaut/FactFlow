@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-20T00:42:06.846Z",
+  "generated_at": "2026-12-20T06:33:53.115Z",
   "corpus_scope": "India-first KBC practice combining historical KBC archives with accumulating structured facts; not an official Sony corpus.",
   "sources": [
     {
@@ -67,7 +67,7 @@
     }
   ],
   "fresh_questions": 0,
-  "playable_questions": 3410,
+  "playable_questions": 3408,
   "translation_pending": 78,
   "removed_generic_questions": 0,
   "pages": [
@@ -232,7 +232,7 @@
       "url": "https://www.iqgarage.com/kbc-questions-and-answers/kbc-8-episode-1-august-17/",
       "status": 200,
       "questions": 0,
-      "last_attempted_at": "2026-12-13"
+      "last_attempted_at": "2026-12-20"
     },
     {
       "season": 8,
@@ -325,7 +325,7 @@
       "url": "https://www.iqgarage.com/kbc-questions-and-answers/kbc-7-episode-1-september-6/",
       "status": 200,
       "questions": 0,
-      "last_attempted_at": "2026-12-13"
+      "last_attempted_at": "2026-12-20"
     },
     {
       "season": 7,
@@ -334,7 +334,7 @@
       "url": "https://www.iqgarage.com/kbc-questions-and-answers/kbc-7-episode-2-september-7/",
       "status": 200,
       "questions": 0,
-      "last_attempted_at": "2026-12-13"
+      "last_attempted_at": "2026-12-20"
     },
     {
       "season": 7,
@@ -343,7 +343,7 @@
       "url": "https://www.iqgarage.com/kbc-questions-and-answers/kbc-7-episode-3-september-8/",
       "status": 200,
       "questions": 0,
-      "last_attempted_at": "2026-12-13"
+      "last_attempted_at": "2026-12-20"
     },
     {
       "season": 7,
@@ -352,7 +352,7 @@
       "url": "https://www.iqgarage.com/kbc-questions-and-answers/kbc-7-episode-4-september-13/",
       "status": 200,
       "questions": 0,
-      "last_attempted_at": "2026-12-13"
+      "last_attempted_at": "2026-12-20"
     },
     {
       "season": 7,
@@ -361,7 +361,7 @@
       "url": "https://www.iqgarage.com/kbc-questions-and-answers/kbc-7-episode-5-september-14/",
       "status": 200,
       "questions": 0,
-      "last_attempted_at": "2026-12-13"
+      "last_attempted_at": "2026-12-20"
     },
     {
       "season": 7,
@@ -2965,136 +2965,140 @@
   "wikidata_state": {
     "india-person-birthplace": {
       "offset": 192,
-      "last_attempted_at": "2026-12-20T00:38:36.022Z",
+      "last_attempted_at": "2026-12-20T06:29:41.711Z",
       "last_result_count": 56,
-      "exhausted": false
+      "exhausted": false,
+      "last_error": "Wikidata india-person-birthplace failed (qlever.dev: 400, query.wikidata.org: The operation was aborted due to timeout)"
     },
     "india-film-director": {
-      "offset": 192,
-      "last_attempted_at": "2026-12-20T00:38:41.582Z",
+      "offset": 240,
+      "last_attempted_at": "2026-12-20T06:29:46.095Z",
       "last_result_count": 56,
       "exhausted": false
     },
     "india-book-author": {
       "offset": 0,
-      "last_attempted_at": "2026-12-20T00:39:01.887Z",
+      "last_attempted_at": "2026-12-20T06:30:06.543Z",
       "last_result_count": 28,
       "exhausted": true,
       "last_error": "Wikidata india-book-author failed (qlever.dev: 400, query.wikidata.org: The operation was aborted due to timeout)"
     },
     "india-state-capital": {
-      "offset": 24,
-      "last_attempted_at": "2026-12-20T00:39:19.434Z",
-      "last_result_count": 32,
-      "exhausted": false
+      "offset": 0,
+      "last_attempted_at": "2026-12-20T06:30:09.998Z",
+      "last_result_count": 18,
+      "exhausted": true
     },
     "world-country-capital": {
       "offset": 72,
-      "last_attempted_at": "2026-12-20T00:39:32.936Z",
+      "last_attempted_at": "2026-12-20T06:30:10.440Z",
       "last_result_count": 32,
-      "exhausted": false
+      "exhausted": false,
+      "last_error": "Wikidata world-country-capital failed (qlever.dev: 400, query.wikidata.org: 502)"
     },
     "world-country-currency": {
-      "offset": 72,
-      "last_attempted_at": "2026-12-20T00:39:42.612Z",
+      "offset": 96,
+      "last_attempted_at": "2026-12-20T06:30:10.770Z",
       "last_result_count": 32,
       "exhausted": false
     },
     "world-heritage-country": {
       "offset": 168,
-      "last_attempted_at": "2026-12-20T00:40:03.207Z",
+      "last_attempted_at": "2026-12-20T06:30:31.326Z",
       "last_result_count": 32,
       "exhausted": false,
       "last_error": "Wikidata world-heritage-country failed (qlever.dev: 400, query.wikidata.org: The operation was aborted due to timeout)"
     },
     "india-athlete-sport": {
-      "offset": 96,
-      "last_attempted_at": "2026-12-20T00:40:13.869Z",
+      "offset": 144,
+      "last_attempted_at": "2026-12-20T06:30:47.861Z",
       "last_result_count": 56,
       "exhausted": false
     },
     "chemical-element-symbol": {
-      "offset": 0,
-      "last_attempted_at": "2026-12-20T00:40:18.262Z",
-      "last_result_count": 22,
-      "exhausted": true
+      "offset": 24,
+      "last_attempted_at": "2026-12-20T06:30:48.718Z",
+      "last_result_count": 32,
+      "exhausted": false
     },
     "india-battle-year": {
       "offset": 0,
-      "last_attempted_at": "2026-12-20T00:40:22.404Z",
+      "last_attempted_at": "2026-12-20T06:30:50.182Z",
       "last_result_count": 26,
       "exhausted": true
     },
     "award-bharat-ratna": {
       "offset": 0,
-      "last_attempted_at": "2026-12-20T00:40:36.471Z",
+      "last_attempted_at": "2026-12-20T06:31:10.619Z",
       "last_result_count": 45,
-      "exhausted": true
+      "exhausted": true,
+      "last_error": "Wikidata foils for award-bharat-ratna failed (qlever.dev: 400, query.wikidata.org: The operation was aborted due to timeout)"
     },
     "award-param-vir-chakra": {
       "offset": 0,
-      "last_attempted_at": "2026-12-20T00:40:46.510Z",
+      "last_attempted_at": "2026-12-20T06:31:30.983Z",
       "last_result_count": 21,
-      "exhausted": true
+      "exhausted": true,
+      "last_error": "Wikidata foils for award-param-vir-chakra failed (qlever.dev: 400, query.wikidata.org: The operation was aborted due to timeout)"
     },
     "award-jnanpith": {
       "offset": 24,
-      "last_attempted_at": "2026-12-20T00:40:46.953Z",
+      "last_attempted_at": "2026-12-20T06:31:51.310Z",
       "last_result_count": 32,
       "exhausted": false,
-      "last_error": "Wikidata foils for award-jnanpith failed (qlever.dev: 400, query.wikidata.org: 429)"
+      "last_error": "Wikidata foils for award-jnanpith failed (qlever.dev: 400, query.wikidata.org: The operation was aborted due to timeout)"
     },
     "award-dadasaheb-phalke": {
       "offset": 24,
-      "last_attempted_at": "2026-12-20T00:41:07.265Z",
+      "last_attempted_at": "2026-12-20T06:32:11.901Z",
       "last_result_count": 32,
       "exhausted": false,
       "last_error": "Wikidata foils for award-dadasaheb-phalke failed (qlever.dev: 400, query.wikidata.org: The operation was aborted due to timeout)"
     },
     "polity-prime-minister": {
       "offset": 0,
-      "last_attempted_at": "2026-12-20T00:41:27.574Z",
+      "last_attempted_at": "2026-12-20T06:32:32.244Z",
       "last_result_count": 12,
       "exhausted": true,
       "last_error": "Wikidata foils for polity-prime-minister failed (qlever.dev: 400, query.wikidata.org: The operation was aborted due to timeout)"
     },
     "polity-president": {
       "offset": 0,
-      "last_attempted_at": "2026-12-20T00:41:31.900Z",
+      "last_attempted_at": "2026-12-20T06:32:52.695Z",
       "last_result_count": 17,
-      "exhausted": true
+      "exhausted": true,
+      "last_error": "Wikidata foils for polity-president failed (qlever.dev: 400, query.wikidata.org: The operation was aborted due to timeout)"
     },
     "polity-chief-justice": {
-      "offset": 0,
-      "last_attempted_at": "2026-12-20T00:41:52.216Z",
-      "last_result_count": 28,
-      "exhausted": true,
-      "last_error": "Wikidata foils for polity-chief-justice failed (qlever.dev: 400, query.wikidata.org: The operation was aborted due to timeout)"
+      "offset": 24,
+      "last_attempted_at": "2026-12-20T06:33:09.039Z",
+      "last_result_count": 32,
+      "exhausted": false
     },
     "mythology-mahabharata": {
-      "offset": 96,
-      "last_attempted_at": "2026-12-20T00:41:53.092Z",
+      "offset": 144,
+      "last_attempted_at": "2026-12-20T06:33:18.096Z",
       "last_result_count": 56,
       "exhausted": false
     },
     "mythology-ramayana": {
-      "offset": 0,
-      "last_attempted_at": "2026-12-20T00:41:54.382Z",
-      "last_result_count": 14,
-      "exhausted": true
-    },
-    "india-monument-state": {
       "offset": 48,
-      "last_attempted_at": "2026-12-20T00:41:59.757Z",
+      "last_attempted_at": "2026-12-20T06:33:32.423Z",
       "last_result_count": 56,
       "exhausted": false
+    },
+    "india-monument-state": {
+      "offset": 0,
+      "last_attempted_at": "2026-12-20T06:33:40.699Z",
+      "last_result_count": 11,
+      "exhausted": true
     }
   },
   "current_affairs_source_version": 1,
   "current_affairs_questions": 70,
   "pattern_profile": {
     "derived_from": 601,
-    "derived_at": "2026-12-20T00:42:06.846Z",
+    "derived_at": "2026-12-20T06:33:53.115Z",
     "note": "Archive questions are pattern evidence only and are never served as practice.",
     "category_mix": {
       "Miscellaneous/Trivia": 0.5008,
@@ -3127,8 +3131,8 @@
     {
       "category": "Miscellaneous/Trivia",
       "target": 0.5008,
-      "actual": 0.2598,
-      "gap": 0.241
+      "actual": 0.26,
+      "gap": 0.2408
     },
     {
       "category": "Polity & Constitution",
@@ -3145,8 +3149,8 @@
     {
       "category": "Sports",
       "target": 0.0982,
-      "actual": 0.0466,
-      "gap": 0.0516
+      "actual": 0.0467,
+      "gap": 0.0515
     },
     {
       "category": "Indian History",
@@ -3193,14 +3197,14 @@
     {
       "category": "Cinema (Bollywood)",
       "target": 0.0782,
-      "actual": 0.1364,
-      "gap": -0.0582
+      "actual": 0.1359,
+      "gap": -0.0577
     },
     {
       "category": "Art & Culture",
       "target": 0.0183,
-      "actual": 0.2501,
-      "gap": -0.2318
+      "actual": 0.2503,
+      "gap": -0.232
     }
   ],
   "questions": [
@@ -24155,7 +24159,7 @@
       "options": [
         "Janez Janša",
         "Andris Kulbergs",
-        "Rumen Radev",
+        "Laura Fernández Delgado",
         "Christophe Mirmand"
       ],
       "correct_option_index": 3,
@@ -25169,9 +25173,9 @@
       "question_text": "Which of these people was awarded the Nobel Prize in Chemistry in 2025?",
       "options": [
         "Richard Robson",
+        "John Clarke",
         "Michel Devoret",
-        "John M. Martinis",
-        "John Clarke"
+        "John M. Martinis"
       ],
       "correct_option_index": 0,
       "question_type": "practice",
@@ -25206,7 +25210,7 @@
         "Francis Halzen",
         "Georg Nagel",
         "Omar M. Yaghi",
-        "Michel Devoret"
+        "John Clarke"
       ],
       "correct_option_index": 2,
       "question_type": "practice",
@@ -25238,7 +25242,7 @@
       "air_date": null,
       "question_text": "Which of these people was awarded the Nobel Prize in Chemistry in 2025?",
       "options": [
-        "John Clarke",
+        "John M. Martinis",
         "Shimon Sakaguchi",
         "Susumu Kitagawa",
         "Fred Ramsdell"
@@ -25273,10 +25277,10 @@
       "air_date": null,
       "question_text": "Which of these people was awarded the Nobel Prize in Physiology or Medicine in 2025?",
       "options": [
-        "Francis Halzen",
+        "Kensō Soai",
         "Shimon Sakaguchi",
         "Henri B. Kagan",
-        "Michel Devoret"
+        "John Clarke"
       ],
       "correct_option_index": 1,
       "question_type": "practice",
@@ -25309,8 +25313,8 @@
       "question_text": "Which of these people was awarded the Nobel Prize in Physiology or Medicine in 2025?",
       "options": [
         "Henri B. Kagan",
+        "John Clarke",
         "Michel Devoret",
-        "John M. Martinis",
         "Fred Ramsdell"
       ],
       "correct_option_index": 3,
@@ -25344,9 +25348,9 @@
       "question_text": "Which of these people was awarded the Nobel Prize in Physiology or Medicine in 2025?",
       "options": [
         "Mary E. Brunkow",
+        "John M. Martinis",
         "Susumu Kitagawa",
-        "Richard Robson",
-        "John Clarke"
+        "Richard Robson"
       ],
       "correct_option_index": 0,
       "question_type": "practice",
@@ -30920,7 +30924,7 @@
       "air_date": null,
       "question_text": "What is the capital of Manipur?",
       "options": [
-        "Itanagar",
+        "Gangtok",
         "Imphal",
         "Shillong",
         "Agartala"
@@ -30954,9 +30958,9 @@
       "air_date": null,
       "question_text": "What is the capital of Meghalaya?",
       "options": [
-        "Chennai",
-        "Lucknow",
-        "Dispur",
+        "Bhubaneswar",
+        "Srivijayapuram",
+        "Agartala",
         "Shillong"
       ],
       "correct_option_index": 3,
@@ -30988,10 +30992,10 @@
       "air_date": null,
       "question_text": "What is the capital of West Bengal?",
       "options": [
-        "Agartala",
-        "Jaipur",
+        "Imphal",
+        "Shillong",
         "Kolkata",
-        "Hyderabad"
+        "Agartala"
       ],
       "correct_option_index": 2,
       "question_type": "practice",
@@ -31022,10 +31026,10 @@
       "air_date": null,
       "question_text": "What is the capital of Tripura?",
       "options": [
-        "Thiruvananthapuram",
-        "Itanagar",
+        "Chandigarh",
+        "Bhubaneswar",
         "Agartala",
-        "Shillong"
+        "Srivijayapuram"
       ],
       "correct_option_index": 2,
       "question_type": "practice",
@@ -31056,10 +31060,10 @@
       "air_date": null,
       "question_text": "What is the capital of Rajasthan?",
       "options": [
-        "Shimla",
-        "Ranchi",
+        "Kolkata",
+        "Chennai",
         "Jaipur",
-        "Bhopal"
+        "Lucknow"
       ],
       "correct_option_index": 2,
       "question_type": "practice",
@@ -31090,10 +31094,10 @@
       "air_date": null,
       "question_text": "What is the capital of Tamil Nadu?",
       "options": [
-        "Gandhinagar",
+        "Lucknow",
         "Chennai",
-        "Thiruvananthapuram",
-        "Kolkata"
+        "Gangtok",
+        "Nagpur"
       ],
       "correct_option_index": 1,
       "question_type": "practice",
@@ -31124,9 +31128,9 @@
       "air_date": null,
       "question_text": "What is the capital of Uttar Pradesh?",
       "options": [
-        "Bhopal",
+        "Gangtok",
+        "Nagpur",
         "Imphal",
-        "Shillong",
         "Lucknow"
       ],
       "correct_option_index": 3,
@@ -31207,7 +31211,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1502",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "state",
@@ -31241,7 +31245,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1505",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "state",
@@ -31275,7 +31279,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1599",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "state",
@@ -31309,7 +31313,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q22048",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "state",
@@ -31343,7 +31347,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q22424",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "state",
@@ -31377,7 +31381,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q26927",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "state",
@@ -31411,7 +31415,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q40888",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "state",
@@ -31445,7 +31449,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q46107",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "state",
@@ -35068,9 +35072,9 @@
       "air_date": null,
       "question_text": "Which currency is associated with Liberia?",
       "options": [
-        "rupee",
-        "euro",
-        "lira",
+        "rand",
+        "peso",
+        "lilangeni",
         "dollar"
       ],
       "correct_option_index": 3,
@@ -35117,7 +35121,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1016",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "world",
         "country",
@@ -35151,7 +35155,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1019",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "world",
         "country",
@@ -35185,7 +35189,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1020",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "world",
         "country",
@@ -35219,7 +35223,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1025",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "world",
         "country",
@@ -35253,7 +35257,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1027",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "world",
         "country",
@@ -35287,7 +35291,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1028",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "world",
         "country",
@@ -35321,7 +35325,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1029",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "world",
         "country",
@@ -35355,7 +35359,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1032",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "world",
         "country",
@@ -35389,7 +35393,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1033",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "world",
         "country",
@@ -35423,7 +35427,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1036",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "world",
         "country",
@@ -35457,7 +35461,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1037",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "world",
         "country",
@@ -35491,7 +35495,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1039",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "world",
         "country",
@@ -35525,7 +35529,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1041",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "world",
         "country",
@@ -40542,10 +40546,10 @@
       "air_date": null,
       "question_text": "With which sport is Manika Batra associated?",
       "options": [
-        "mountaineering",
-        "athletics",
+        "volleyball",
+        "badminton",
         "table tennis",
-        "badminton"
+        "athletics"
       ],
       "correct_option_index": 2,
       "question_type": "practice",
@@ -40610,10 +40614,10 @@
       "air_date": null,
       "question_text": "With which sport is KL Rahul associated?",
       "options": [
-        "tennis",
+        "golf",
         "cricket",
-        "chess",
-        "athletics"
+        "basketball",
+        "volleyball"
       ],
       "correct_option_index": 1,
       "question_type": "practice",
@@ -40644,9 +40648,9 @@
       "air_date": null,
       "question_text": "With which sport is Padmini Rout associated?",
       "options": [
-        "artistic gymnastics",
-        "professional wrestling",
-        "boxing",
+        "volleyball",
+        "table tennis",
+        "field hockey",
         "chess"
       ],
       "correct_option_index": 3,
@@ -40678,9 +40682,9 @@
       "air_date": null,
       "question_text": "With which sport is Ramanathan Krishnan associated?",
       "options": [
-        "table tennis",
-        "mountaineering",
-        "shooting sports",
+        "boxing",
+        "cricket",
+        "chess",
         "tennis"
       ],
       "correct_option_index": 3,
@@ -40761,7 +40765,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q2104148",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "athlete",
@@ -40795,7 +40799,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q3007571",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "athlete",
@@ -40829,7 +40833,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q3595559",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "athlete",
@@ -40863,7 +40867,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q5620263",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "athlete",
@@ -40897,7 +40901,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q804684",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "athlete",
@@ -40931,7 +40935,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1389571",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "athlete",
@@ -40950,10 +40954,10 @@
       "air_date": null,
       "question_text": "With which sport is Yuki Bhambri associated?",
       "options": [
-        "mountaineering",
-        "shooting sports",
+        "basketball",
+        "volleyball",
         "tennis",
-        "freestyle wrestling"
+        "table tennis"
       ],
       "correct_option_index": 2,
       "question_type": "practice",
@@ -40985,9 +40989,9 @@
       "question_text": "With which sport is Prakash Padukone associated?",
       "options": [
         "badminton",
-        "mountaineering",
-        "shooting sports",
-        "freestyle wrestling"
+        "table tennis",
+        "tennis",
+        "field hockey"
       ],
       "correct_option_index": 0,
       "question_type": "practice",
@@ -41033,7 +41037,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q17386461",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "athlete",
@@ -41067,7 +41071,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1797686",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "athlete",
@@ -41101,7 +41105,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q18205297",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "athlete",
@@ -41135,7 +41139,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q25990418",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "athlete",
@@ -41169,7 +41173,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q26132281",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "athlete",
@@ -41203,7 +41207,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q2657648",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "athlete",
@@ -41237,7 +41241,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q270100",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "athlete",
@@ -41271,7 +41275,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q27780754",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "athlete",
@@ -41305,7 +41309,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q3519505",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "athlete",
@@ -41339,7 +41343,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q3519679",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "athlete",
@@ -41373,7 +41377,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q540471",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "athlete",
@@ -41407,7 +41411,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q63191809",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "athlete",
@@ -41441,7 +41445,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q982805",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "athlete",
@@ -41475,7 +41479,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q122904975",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "athlete",
@@ -41509,7 +41513,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q15620976",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "athlete",
@@ -41543,7 +41547,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q18205475",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "athlete",
@@ -41577,7 +41581,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q2003153",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "athlete",
@@ -41611,7 +41615,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1038",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "science",
         "chemistry",
@@ -41645,7 +41649,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1046",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "science",
         "chemistry",
@@ -41679,7 +41683,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1053",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "science",
         "chemistry",
@@ -41713,7 +41717,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1054",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "science",
         "chemistry",
@@ -41747,7 +41751,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1086",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "science",
         "chemistry",
@@ -41781,7 +41785,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1087",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "science",
         "chemistry",
@@ -41815,7 +41819,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1089",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "science",
         "chemistry",
@@ -41849,7 +41853,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1090",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "science",
         "chemistry",
@@ -41883,7 +41887,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1091",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "science",
         "chemistry",
@@ -41917,7 +41921,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1094",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "science",
         "chemistry",
@@ -41951,7 +41955,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1096",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "science",
         "chemistry",
@@ -41985,7 +41989,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1098",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "science",
         "chemistry",
@@ -42019,7 +42023,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1099",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "science",
         "chemistry",
@@ -42053,7 +42057,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1100",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "science",
         "chemistry",
@@ -42087,7 +42091,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1102",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "science",
         "chemistry",
@@ -42121,7 +42125,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1103",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "science",
         "chemistry",
@@ -42155,7 +42159,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1105",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "science",
         "chemistry",
@@ -42189,7 +42193,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1106",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "science",
         "chemistry",
@@ -42223,7 +42227,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1108",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "science",
         "chemistry",
@@ -42257,7 +42261,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1109",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "science",
         "chemistry",
@@ -42291,7 +42295,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1112",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "science",
         "chemistry",
@@ -42325,7 +42329,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1115",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "science",
         "chemistry",
@@ -42359,7 +42363,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1119",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "science",
         "chemistry",
@@ -42393,7 +42397,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1121",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "science",
         "chemistry",
@@ -49771,7 +49775,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q12420502",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "polity",
@@ -49805,7 +49809,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q12438045",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "polity",
@@ -49839,7 +49843,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q12448533",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "polity",
@@ -49873,7 +49877,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q15689463",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "polity",
@@ -49907,7 +49911,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q15705785",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "polity",
@@ -49941,7 +49945,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q16018219",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "polity",
@@ -49975,7 +49979,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q16151998",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "polity",
@@ -50009,7 +50013,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q16186986",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "polity",
@@ -50043,7 +50047,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q17386228",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "polity",
@@ -50077,7 +50081,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1766088",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "polity",
@@ -50111,7 +50115,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1938571",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "polity",
@@ -50145,7 +50149,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q2127244",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "polity",
@@ -50179,7 +50183,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q2724699",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "polity",
@@ -50213,7 +50217,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q3595282",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "polity",
@@ -50247,7 +50251,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q3647356",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "polity",
@@ -50281,7 +50285,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q3647366",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "polity",
@@ -50315,7 +50319,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q3647378",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "polity",
@@ -50349,7 +50353,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q3647390",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "polity",
@@ -50383,7 +50387,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q3688096",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "polity",
@@ -50417,7 +50421,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q3688100",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "polity",
@@ -50451,7 +50455,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q3688104",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "polity",
@@ -50485,7 +50489,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q3688741",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "polity",
@@ -50519,7 +50523,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q4699787",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "polity",
@@ -50553,7 +50557,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q4739197",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "polity",
@@ -53545,7 +53549,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q107542466",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "mythology",
@@ -53579,7 +53583,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q107600071",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "mythology",
@@ -53613,7 +53617,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q107600165",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "mythology",
@@ -53647,7 +53651,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q107639073",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "mythology",
@@ -53681,7 +53685,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1157763",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "mythology",
@@ -53715,7 +53719,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q119854811",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "mythology",
@@ -53749,7 +53753,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q128335",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "mythology",
@@ -53783,7 +53787,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q12989817",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "mythology",
@@ -53817,7 +53821,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q130683128",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "mythology",
@@ -53851,7 +53855,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q130684498",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "mythology",
@@ -53885,7 +53889,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q130704978",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "mythology",
@@ -53919,7 +53923,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q130705123",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "mythology",
@@ -53953,7 +53957,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q130705212",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "mythology",
@@ -53987,7 +53991,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q130705264",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "mythology",
@@ -54021,7 +54025,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q130708027",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "mythology",
@@ -54055,7 +54059,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q130708933",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "mythology",
@@ -54089,7 +54093,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1323463",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "mythology",
@@ -54123,7 +54127,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q13552969",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "mythology",
@@ -54157,7 +54161,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1425665",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "mythology",
@@ -54191,7 +54195,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1427875",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "mythology",
@@ -54225,7 +54229,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1500207",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "mythology",
@@ -54259,7 +54263,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q15845447",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "mythology",
@@ -54293,7 +54297,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q160213",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "mythology",
@@ -54327,7 +54331,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1642905",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "mythology",
@@ -54361,7 +54365,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q16964006",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "mythology",
@@ -54395,7 +54399,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q17006691",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "mythology",
@@ -54429,7 +54433,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q17009368",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "mythology",
@@ -54463,7 +54467,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q17058396",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "mythology",
@@ -54497,7 +54501,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q18128451",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "mythology",
@@ -54531,7 +54535,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q18207515",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "mythology",
@@ -54565,7 +54569,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q188618",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "mythology",
@@ -54599,7 +54603,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q188676",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "mythology",
@@ -54633,7 +54637,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q191114",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "mythology",
@@ -54667,7 +54671,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1969788",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "mythology",
@@ -54701,7 +54705,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q19807718",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "mythology",
@@ -54735,7 +54739,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1987450",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "mythology",
@@ -54769,7 +54773,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1987461",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "mythology",
@@ -54803,7 +54807,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q19898522",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "mythology",
@@ -54837,7 +54841,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1996692",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "mythology",
@@ -54871,7 +54875,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q2043788",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "mythology",
@@ -54905,7 +54909,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q21027196",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "mythology",
@@ -54939,7 +54943,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q223617",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "mythology",
@@ -54973,7 +54977,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q2321180",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "mythology",
@@ -55007,7 +55011,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q2342567",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "mythology",
@@ -55041,7 +55045,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q235102",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "mythology",
@@ -55075,7 +55079,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q2355378",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "mythology",
@@ -55109,7 +55113,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q2367292",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "mythology",
@@ -56828,10 +56832,10 @@
       "air_date": null,
       "question_text": "In which Indian state or union territory is “Varkala Beach” located?",
       "options": [
-        "Manipur",
-        "Bihar",
+        "Tamil Nadu",
+        "Odisha",
         "Kerala",
-        "Telangana"
+        "Karnataka"
       ],
       "correct_option_index": 2,
       "question_type": "practice",
@@ -56965,9 +56969,9 @@
       "question_text": "In which Indian state or union territory is “Pushpagiri Wildlife Sanctuary” located?",
       "options": [
         "Karnataka",
-        "Uttarakhand",
-        "Manipur",
-        "Maharashtra"
+        "Kerala",
+        "Odisha",
+        "Tamil Nadu"
       ],
       "correct_option_index": 0,
       "question_type": "practice",
@@ -56998,9 +57002,9 @@
       "air_date": null,
       "question_text": "In which Indian state or union territory is “St Thomas Fort” located?",
       "options": [
+        "Odisha",
+        "Karnataka",
         "Tamil Nadu",
-        "Uttarakhand",
-        "Maharashtra",
         "Kerala"
       ],
       "correct_option_index": 3,
@@ -57033,9 +57037,9 @@
       "question_text": "In which Indian state or union territory is “Kudremukh National Park” located?",
       "options": [
         "Karnataka",
+        "Tamil Nadu",
         "Kerala",
-        "Uttar Pradesh",
-        "Assam"
+        "Odisha"
       ],
       "correct_option_index": 0,
       "question_type": "practice",
@@ -57081,7 +57085,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q3522009",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "monument",
@@ -57115,7 +57119,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q3522109",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "monument",
@@ -57134,10 +57138,10 @@
       "air_date": null,
       "question_text": "In which Indian state or union territory is “Bhitarkanika Mangroves” located?",
       "options": [
-        "West Bengal",
-        "Uttar Pradesh",
+        "Kerala",
+        "Karnataka",
         "Odisha",
-        "Himachal Pradesh"
+        "Tamil Nadu"
       ],
       "correct_option_index": 2,
       "question_type": "practice",
@@ -57183,7 +57187,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q6437601",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "monument",
@@ -57217,7 +57221,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q6807544",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "monument",
@@ -57251,7 +57255,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q681937",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "monument",
@@ -63254,10 +63258,10 @@
       "air_date": null,
       "question_text": "Who directed the Indian film “Hey Ram”?",
       "options": [
-        "Taika Waititi",
-        "Rakesh Roshan",
+        "Yash Chopra",
+        "Kunal Kohli",
         "Kamal Haasan",
-        "Neeraj Pandey"
+        "Sandeep Vanga"
       ],
       "correct_option_index": 2,
       "question_type": "practice",
@@ -63289,9 +63293,9 @@
       "question_text": "Who directed the Indian film “Sivaji”?",
       "options": [
         "S. Shankar",
-        "Deepa Mehta",
-        "Kundan Shah",
-        "Rajiv Mehra"
+        "Yash Chopra",
+        "Kunal Kohli",
+        "Aditya Dhar"
       ],
       "correct_option_index": 0,
       "question_type": "practice",
@@ -63337,7 +63341,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q779318",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "film",
@@ -63371,7 +63375,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q891821",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "film",
@@ -63405,7 +63409,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q23089",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "film",
@@ -63439,7 +63443,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1058539",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "film",
@@ -63473,7 +63477,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q14719604",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "film",
@@ -63507,7 +63511,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q16251431",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "film",
@@ -63541,7 +63545,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1645003",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "film",
@@ -63575,7 +63579,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1785725",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "film",
@@ -63609,7 +63613,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1801544",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "film",
@@ -63643,7 +63647,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q19804229",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "film",
@@ -63677,7 +63681,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q2036518",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "film",
@@ -63711,7 +63715,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q263006",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "film",
@@ -63745,7 +63749,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q27957931",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "film",
@@ -63779,7 +63783,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q28419404",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "film",
@@ -63813,7 +63817,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q300814",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "film",
@@ -63847,7 +63851,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q3031575",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "film",
@@ -63881,7 +63885,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q30327528",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "film",
@@ -63915,7 +63919,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q5167481",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "film",
@@ -63949,7 +63953,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q58411644",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "film",
@@ -63983,7 +63987,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q6404200",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "film",
@@ -64017,7 +64021,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q851395",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "film",
@@ -64051,7 +64055,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q852001",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "film",
@@ -64085,7 +64089,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q938401",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "film",
@@ -64119,7 +64123,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q108940413",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "film",
@@ -64153,7 +64157,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q115673833",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "film",
@@ -64187,7 +64191,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1193810",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "film",
@@ -64255,7 +64259,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1571956",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "film",
@@ -64289,7 +64293,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q15747101",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "film",
@@ -64323,7 +64327,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1587154",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "film",
@@ -64357,7 +64361,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1601060",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "film",
@@ -64391,7 +64395,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1636437",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "film",
@@ -64425,7 +64429,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1651780",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "film",
@@ -64459,7 +64463,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q17113531",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "film",
@@ -64493,7 +64497,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q19824636",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "film",
@@ -64527,7 +64531,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q20900127",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "film",
@@ -64546,10 +64550,10 @@
       "air_date": null,
       "question_text": "Who directed the Indian film “Salaam-e-Ishq”?",
       "options": [
-        "Mahesh Bhatt",
+        "Nishikant Kamat",
         "Nikhil Advani",
-        "Priyadarshan",
-        "Duniya Soori"
+        "Kunal Kohli",
+        "Saket Chaudhary"
       ],
       "correct_option_index": 1,
       "question_type": "practice",
@@ -64561,7 +64565,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q2213842",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "film",
@@ -64580,10 +64584,10 @@
       "air_date": null,
       "question_text": "Who directed the Indian film “7 Khoon Maaf”?",
       "options": [
-        "Guru Dutt",
-        "R. Balki",
+        "Sajid Khan",
+        "Raj Kapoor",
         "Vishal Bhardwaj",
-        "K. S. Adhiyaman"
+        "Bimal Roy"
       ],
       "correct_option_index": 2,
       "question_type": "practice",
@@ -64595,7 +64599,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q2818330",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "film",
@@ -64614,10 +64618,10 @@
       "air_date": null,
       "question_text": "Who directed the Indian film “Aashiqui”?",
       "options": [
-        "Nikhil Advani",
-        "ARUN NAYAK AK",
+        "S. Shankar",
+        "Imtiaz Ali",
         "Mahesh Bhatt",
-        "Prakash Mehra"
+        "Pradeep Sarkar"
       ],
       "correct_option_index": 2,
       "question_type": "practice",
@@ -64629,7 +64633,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q2820108",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "film",
@@ -66635,7 +66639,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1042",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "world",
         "country",
@@ -66669,7 +66673,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1044",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "world",
         "country",
@@ -66703,7 +66707,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1045",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "world",
         "country",
@@ -66737,7 +66741,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1049",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "world",
         "country",
@@ -66771,7 +66775,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1050",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "world",
         "country",
@@ -66805,7 +66809,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q21203",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "world",
         "country",
@@ -66825,9 +66829,9 @@
       "question_text": "Which currency is associated with Curaçao?",
       "options": [
         "guilder",
-        "rand",
-        "peso",
-        "dram"
+        "loti",
+        "euro",
+        "rand"
       ],
       "correct_option_index": 0,
       "question_type": "practice",
@@ -66839,7 +66843,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q25279",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "world",
         "country",
@@ -66858,10 +66862,10 @@
       "air_date": null,
       "question_text": "Which currency is associated with South Africa?",
       "options": [
-        "convertible peso",
-        "peso",
+        "shilling",
+        "lilangeni",
         "rand",
-        "dram"
+        "loti"
       ],
       "correct_option_index": 2,
       "question_type": "practice",
@@ -66873,7 +66877,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q258",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "world",
         "country",
@@ -70239,7 +70243,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q2721515",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "athlete",
@@ -70273,7 +70277,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q3129379",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "athlete",
@@ -70307,7 +70311,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q7292990",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "athlete",
@@ -70341,7 +70345,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q7487531",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "athlete",
@@ -70375,7 +70379,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q982820",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "athlete",
@@ -70409,7 +70413,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q13422431",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "athlete",
@@ -70443,7 +70447,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1806284",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "athlete",
@@ -70477,7 +70481,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q2030134",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "athlete",
@@ -70511,7 +70515,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q3345095",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "athlete",
@@ -70545,7 +70549,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q3518502",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "athlete",
@@ -70579,7 +70583,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q3526852",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "athlete",
@@ -70613,7 +70617,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q43013505",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "athlete",
@@ -70647,7 +70651,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q6893331",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "athlete",
@@ -70681,7 +70685,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q983595",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "athlete",
@@ -70700,9 +70704,9 @@
       "air_date": null,
       "question_text": "With which sport is Mir Sultan Khan associated?",
       "options": [
-        "badminton",
-        "field hockey",
+        "volleyball",
         "table tennis",
+        "field hockey",
         "chess"
       ],
       "correct_option_index": 3,
@@ -70715,7 +70719,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1351701",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "athlete",
@@ -70734,9 +70738,9 @@
       "air_date": null,
       "question_text": "With which sport is Ajinkya Rahane associated?",
       "options": [
-        "wrestling",
-        "athletics",
-        "badminton",
+        "volleyball",
+        "table tennis",
+        "field hockey",
         "cricket"
       ],
       "correct_option_index": 3,
@@ -70749,7 +70753,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q137669",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "athlete",
@@ -71361,7 +71365,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q929711",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "athlete",
@@ -79793,7 +79797,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q104821313",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "film",
@@ -79827,7 +79831,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1109255",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "film",
@@ -80303,7 +80307,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1624299",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "film",
@@ -80424,10 +80428,10 @@
       "air_date": null,
       "question_text": "Who directed the Indian film “Maine Pyar Kiya”?",
       "options": [
-        "Duniya Soori",
-        "Anees Bazmee",
+        "Manmohan Desai",
+        "Satish Kaushik",
         "Sooraj R. Barjatya",
-        "Zoya Akhtar"
+        "Shyam Benegal"
       ],
       "correct_option_index": 2,
       "question_type": "practice",
@@ -80439,7 +80443,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1798105",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "film",
@@ -80492,10 +80496,10 @@
       "air_date": null,
       "question_text": "Who directed the Indian film “Luck by Chance”?",
       "options": [
-        "Nikhil Advani",
-        "ARUN NAYAK AK",
+        "Bimal Roy",
+        "Farhan Akhtar",
         "Zoya Akhtar",
-        "Prakash Mehra"
+        "Mira Nair"
       ],
       "correct_option_index": 2,
       "question_type": "practice",
@@ -80507,7 +80511,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1873709",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "film",
@@ -80798,10 +80802,10 @@
       "air_date": null,
       "question_text": "Who directed the Indian film “Andaz Apna Apna”?",
       "options": [
-        "Anil Sharma",
+        "Rakesh Roshan",
         "Rajkumar Santoshi",
-        "Yash Chopra",
-        "Hema Malini"
+        "Sandeep Vanga",
+        "Aanand L. Rai"
       ],
       "correct_option_index": 1,
       "question_type": "practice",
@@ -80813,7 +80817,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q283481",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "film",
@@ -99955,7 +99959,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1191",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "state",
@@ -124742,7 +124746,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1013",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "world",
         "country",
@@ -134996,9 +135000,9 @@
       "question_text": "In which Indian state or union territory is “Nakula Sahadeva Ratha” located?",
       "options": [
         "Tamil Nadu",
-        "Bihar",
-        "Himachal Pradesh",
-        "Goa"
+        "Karnataka",
+        "Kerala",
+        "Odisha"
       ],
       "correct_option_index": 0,
       "question_type": "practice",
@@ -135507,8 +135511,8 @@
       "options": [
         "Andris Kulbergs",
         "Mamitiana Rajaonarison",
-        "Rumen Radev",
-        "Laura Fernández Delgado"
+        "Laura Fernández Delgado",
+        "Rumen Radev"
       ],
       "correct_option_index": 1,
       "question_type": "practice",
@@ -135679,8 +135683,8 @@
       "options": [
         "Georg Nagel",
         "Omar M. Yaghi",
-        "Kensō Soai",
-        "Francis Halzen"
+        "Francis Halzen",
+        "Kensō Soai"
       ],
       "correct_option_index": 0,
       "question_type": "practice",
@@ -135886,7 +135890,7 @@
         "Francis Halzen",
         "Georg Nagel",
         "Kensō Soai",
-        "Michel Devoret"
+        "John Clarke"
       ],
       "correct_option_index": 2,
       "question_type": "practice",
@@ -135919,9 +135923,9 @@
       "question_text": "Which of these people was awarded the Nobel Prize in Chemistry in 2026?",
       "options": [
         "Henri B. Kagan",
+        "John Clarke",
         "Michel Devoret",
-        "John M. Martinis",
-        "John Clarke"
+        "John M. Martinis"
       ],
       "correct_option_index": 0,
       "question_type": "practice",
@@ -136498,10 +136502,10 @@
       "air_date": null,
       "question_text": "With which sport is Avani Lekhara associated?",
       "options": [
-        "archery",
+        "basketball",
         "shooting sports",
-        "chess",
-        "field hockey"
+        "volleyball",
+        "badminton"
       ],
       "correct_option_index": 1,
       "question_type": "practice",
@@ -136513,7 +136517,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q107504678",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "athlete",
@@ -136840,9 +136844,9 @@
       "air_date": null,
       "question_text": "With which sport is Aman Sehrawat associated?",
       "options": [
+        "competitive swimming",
         "association football",
         "shooting sports",
-        "field hockey",
         "freestyle wrestling"
       ],
       "correct_option_index": 3,
@@ -136855,7 +136859,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q117768657",
-      "source_accessed_at": "2026-12-19",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "india",
         "athlete",
@@ -137705,7 +137709,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1246",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-20",
       "tags": [
         "world",
         "country",
@@ -139315,74 +139319,6 @@
       "language_original": "en",
       "translation_status": "not required",
       "explanation": "Wikidata records Vadnagar as the birthplace of Narendra Modi.",
-      "provenance_status": "Wikidata structured fact; options generated from same-type facts; answer not independently verified"
-    },
-    {
-      "id": "wd-india-film-director-Q586061",
-      "canonical_key": "wd-india-film-director-Q586061",
-      "season": null,
-      "episode": null,
-      "air_date": null,
-      "question_text": "Who directed the Indian film “Umrao Jaan”?",
-      "options": [
-        "Omung Kumar",
-        "Muzaffar Ali",
-        "Milan Luthria",
-        "Nitesh Tiwari"
-      ],
-      "correct_option_index": 1,
-      "question_type": "practice",
-      "category": "Cinema (Bollywood)",
-      "subcategory": "india-film-director",
-      "question_shape": "lookup",
-      "difficulty_tier": "Tier 2",
-      "prize_level_asked_at": null,
-      "source": "Wikidata structured facts",
-      "source_schema_version": 5,
-      "source_url": "http://www.wikidata.org/entity/Q586061",
-      "source_accessed_at": "2026-12-19",
-      "tags": [
-        "india",
-        "film",
-        "director"
-      ],
-      "language_original": "en",
-      "translation_status": "not required",
-      "explanation": "Wikidata lists Muzaffar Ali as the director of Umrao Jaan.",
-      "provenance_status": "Wikidata structured fact; options generated from same-type facts; answer not independently verified"
-    },
-    {
-      "id": "wd-india-film-director-Q3595073",
-      "canonical_key": "wd-india-film-director-Q3595073",
-      "season": null,
-      "episode": null,
-      "air_date": null,
-      "question_text": "Who directed the Indian film “Agneepath”?",
-      "options": [
-        "Shakun Batra",
-        "Mahesh Bhatt",
-        "Kunal Kohli",
-        "Karan Malhotra"
-      ],
-      "correct_option_index": 3,
-      "question_type": "practice",
-      "category": "Cinema (Bollywood)",
-      "subcategory": "india-film-director",
-      "question_shape": "lookup",
-      "difficulty_tier": "Tier 2",
-      "prize_level_asked_at": null,
-      "source": "Wikidata structured facts",
-      "source_schema_version": 5,
-      "source_url": "http://www.wikidata.org/entity/Q3595073",
-      "source_accessed_at": "2026-12-19",
-      "tags": [
-        "india",
-        "film",
-        "director"
-      ],
-      "language_original": "en",
-      "translation_status": "not required",
-      "explanation": "Wikidata lists Karan Malhotra as the director of Agneepath.",
       "provenance_status": "Wikidata structured fact; options generated from same-type facts; answer not independently verified"
     }
   ]
