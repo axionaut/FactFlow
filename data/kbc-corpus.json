@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-23T12:30:31.869Z",
+  "generated_at": "2026-12-23T18:28:37.311Z",
   "corpus_scope": "India-first KBC practice combining historical KBC archives with accumulating structured facts; not an official Sony corpus.",
   "sources": [
     {
@@ -66,8 +66,8 @@
       "pages": 5
     }
   ],
-  "fresh_questions": 0,
-  "playable_questions": 3411,
+  "fresh_questions": 1,
+  "playable_questions": 3412,
   "translation_pending": 78,
   "removed_generic_questions": 0,
   "pages": [
@@ -2094,7 +2094,7 @@
       "url": "https://www.gksection.com/kbc-15-episode-7-questions-answers-hindi/",
       "status": 200,
       "questions": 0,
-      "last_attempted_at": "2026-12-16"
+      "last_attempted_at": "2026-12-23"
     },
     {
       "season": 15,
@@ -2103,7 +2103,7 @@
       "url": "https://www.gksection.com/kbc-15-episode-8-questions-answers-hindi/",
       "status": 200,
       "questions": 0,
-      "last_attempted_at": "2026-12-16"
+      "last_attempted_at": "2026-12-23"
     },
     {
       "season": 15,
@@ -2112,7 +2112,7 @@
       "url": "https://www.gksection.com/kbc-15-episode-9-questions-answers-hindi/",
       "status": 200,
       "questions": 0,
-      "last_attempted_at": "2026-12-16"
+      "last_attempted_at": "2026-12-23"
     },
     {
       "season": 15,
@@ -2121,7 +2121,7 @@
       "url": "https://www.gksection.com/kbc-15-episode-10-questions-answers-hindi/",
       "status": 200,
       "questions": 0,
-      "last_attempted_at": "2026-12-16"
+      "last_attempted_at": "2026-12-23"
     },
     {
       "season": 15,
@@ -2130,7 +2130,7 @@
       "url": "https://www.gksection.com/kbc-15-episode-11-questions-answers-hindi/",
       "status": 200,
       "questions": 0,
-      "last_attempted_at": "2026-12-16"
+      "last_attempted_at": "2026-12-23"
     },
     {
       "season": 15,
@@ -2139,7 +2139,7 @@
       "url": "https://www.gksection.com/kbc-15-episode-12-questions-answers-hindi/",
       "status": 200,
       "questions": 0,
-      "last_attempted_at": "2026-12-16"
+      "last_attempted_at": "2026-12-23"
     },
     {
       "season": 15,
@@ -2964,133 +2964,134 @@
   "wikidata_source_version": 5,
   "wikidata_state": {
     "india-person-birthplace": {
-      "offset": 720,
-      "last_attempted_at": "2026-12-23T12:27:34.768Z",
+      "offset": 768,
+      "last_attempted_at": "2026-12-23T18:25:43.588Z",
       "last_result_count": 56,
       "exhausted": false
     },
     "india-film-director": {
-      "offset": 288,
-      "last_attempted_at": "2026-12-23T12:27:55.075Z",
+      "offset": 336,
+      "last_attempted_at": "2026-12-23T18:25:50.818Z",
       "last_result_count": 56,
-      "exhausted": false,
-      "last_error": "Wikidata india-film-director failed (qlever.dev: 400, query.wikidata.org: The operation was aborted due to timeout)"
+      "exhausted": false
     },
     "india-book-author": {
       "offset": 0,
-      "last_attempted_at": "2026-12-23T12:28:08.459Z",
+      "last_attempted_at": "2026-12-23T18:26:11.243Z",
       "last_result_count": 28,
-      "exhausted": true
+      "exhausted": true,
+      "last_error": "Wikidata india-book-author failed (qlever.dev: 400, query.wikidata.org: The operation was aborted due to timeout)"
     },
     "india-state-capital": {
-      "offset": 0,
-      "last_attempted_at": "2026-12-23T12:28:09.784Z",
-      "last_result_count": 18,
-      "exhausted": true
+      "offset": 24,
+      "last_attempted_at": "2026-12-23T18:26:12.371Z",
+      "last_result_count": 32,
+      "exhausted": false
     },
     "world-country-capital": {
-      "offset": 144,
-      "last_attempted_at": "2026-12-23T12:28:11.733Z",
+      "offset": 168,
+      "last_attempted_at": "2026-12-23T18:26:19.860Z",
       "last_result_count": 32,
       "exhausted": false
     },
     "world-country-currency": {
-      "offset": 144,
-      "last_attempted_at": "2026-12-23T12:28:16.122Z",
+      "offset": 168,
+      "last_attempted_at": "2026-12-23T18:26:22.512Z",
       "last_result_count": 32,
       "exhausted": false
     },
     "world-heritage-country": {
-      "offset": 432,
-      "last_attempted_at": "2026-12-23T12:28:23.283Z",
+      "offset": 456,
+      "last_attempted_at": "2026-12-23T18:26:26.442Z",
       "last_result_count": 32,
       "exhausted": false
     },
     "india-athlete-sport": {
-      "offset": 144,
-      "last_attempted_at": "2026-12-23T12:28:28.790Z",
-      "last_result_count": 56,
-      "exhausted": false
+      "offset": 0,
+      "last_attempted_at": "2026-12-23T18:26:34.726Z",
+      "last_result_count": 25,
+      "exhausted": true
     },
     "chemical-element-symbol": {
-      "offset": 72,
-      "last_attempted_at": "2026-12-23T12:28:30.309Z",
+      "offset": 96,
+      "last_attempted_at": "2026-12-23T18:26:35.802Z",
       "last_result_count": 32,
       "exhausted": false
     },
     "india-battle-year": {
       "offset": 0,
-      "last_attempted_at": "2026-12-23T12:28:33.228Z",
+      "last_attempted_at": "2026-12-23T18:26:43.386Z",
       "last_result_count": 26,
       "exhausted": true
     },
     "award-bharat-ratna": {
       "offset": 0,
-      "last_attempted_at": "2026-12-23T12:28:45.882Z",
+      "last_attempted_at": "2026-12-23T18:27:03.839Z",
       "last_result_count": 45,
-      "exhausted": true
+      "exhausted": true,
+      "last_error": "Wikidata foils for award-bharat-ratna failed (qlever.dev: 400, query.wikidata.org: The operation was aborted due to timeout)"
     },
     "award-param-vir-chakra": {
       "offset": 0,
-      "last_attempted_at": "2026-12-23T12:29:06.291Z",
+      "last_attempted_at": "2026-12-23T18:27:21.653Z",
       "last_result_count": 21,
-      "exhausted": true,
-      "last_error": "Wikidata foils for award-param-vir-chakra failed (qlever.dev: 400, query.wikidata.org: The operation was aborted due to timeout)"
+      "exhausted": true
     },
     "award-jnanpith": {
       "offset": 48,
-      "last_attempted_at": "2026-12-23T12:29:16.053Z",
+      "last_attempted_at": "2026-12-23T18:27:41.964Z",
       "last_result_count": 32,
-      "exhausted": false
+      "exhausted": false,
+      "last_error": "Wikidata foils for award-jnanpith failed (qlever.dev: 400, query.wikidata.org: The operation was aborted due to timeout)"
     },
     "award-dadasaheb-phalke": {
-      "offset": 48,
-      "last_attempted_at": "2026-12-23T12:29:35.285Z",
-      "last_result_count": 32,
-      "exhausted": false
+      "offset": 0,
+      "last_attempted_at": "2026-12-23T18:27:51.385Z",
+      "last_result_count": 8,
+      "exhausted": true
     },
     "polity-prime-minister": {
       "offset": 0,
-      "last_attempted_at": "2026-12-23T12:29:46.564Z",
+      "last_attempted_at": "2026-12-23T18:27:59.067Z",
       "last_result_count": 12,
       "exhausted": true
     },
     "polity-president": {
       "offset": 0,
-      "last_attempted_at": "2026-12-23T12:30:04.557Z",
+      "last_attempted_at": "2026-12-23T18:28:06.534Z",
       "last_result_count": 17,
       "exhausted": true
     },
     "polity-chief-justice": {
-      "offset": 24,
-      "last_attempted_at": "2026-12-23T12:30:14.948Z",
-      "last_result_count": 32,
-      "exhausted": false
-    },
-    "mythology-mahabharata": {
-      "offset": 192,
-      "last_attempted_at": "2026-12-23T12:30:16.730Z",
-      "last_result_count": 56,
-      "exhausted": false
-    },
-    "mythology-ramayana": {
       "offset": 0,
-      "last_attempted_at": "2026-12-23T12:30:17.668Z",
-      "last_result_count": 14,
+      "last_attempted_at": "2026-12-23T18:28:14.084Z",
+      "last_result_count": 28,
       "exhausted": true
     },
-    "india-monument-state": {
+    "mythology-mahabharata": {
+      "offset": 0,
+      "last_attempted_at": "2026-12-23T18:28:16.241Z",
+      "last_result_count": 22,
+      "exhausted": true
+    },
+    "mythology-ramayana": {
       "offset": 48,
-      "last_attempted_at": "2026-12-23T12:30:27.633Z",
+      "last_attempted_at": "2026-12-23T18:28:17.151Z",
       "last_result_count": 56,
       "exhausted": false
+    },
+    "india-monument-state": {
+      "offset": 0,
+      "last_attempted_at": "2026-12-23T18:28:21.058Z",
+      "last_result_count": 11,
+      "exhausted": true
     }
   },
   "current_affairs_source_version": 1,
   "current_affairs_questions": 71,
   "pattern_profile": {
     "derived_from": 601,
-    "derived_at": "2026-12-23T12:30:31.869Z",
+    "derived_at": "2026-12-23T18:28:37.311Z",
     "note": "Archive questions are pattern evidence only and are never served as practice.",
     "category_mix": {
       "Miscellaneous/Trivia": 0.5008,
@@ -3189,14 +3190,14 @@
     {
       "category": "Cinema (Bollywood)",
       "target": 0.0782,
-      "actual": 0.136,
-      "gap": -0.0578
+      "actual": 0.1363,
+      "gap": -0.0581
     },
     {
       "category": "Art & Culture",
       "target": 0.0183,
-      "actual": 0.2501,
-      "gap": -0.2318
+      "actual": 0.25,
+      "gap": -0.2317
     }
   ],
   "questions": [
@@ -25165,9 +25166,9 @@
       "question_text": "Which of these people was awarded the Nobel Prize in Chemistry in 2025?",
       "options": [
         "Richard Robson",
-        "John Clarke",
         "Michel Devoret",
-        "John M. Martinis"
+        "John M. Martinis",
+        "John Clarke"
       ],
       "correct_option_index": 0,
       "question_type": "practice",
@@ -25202,7 +25203,7 @@
         "Francis Halzen",
         "Georg Nagel",
         "Omar M. Yaghi",
-        "John Clarke"
+        "Michel Devoret"
       ],
       "correct_option_index": 2,
       "question_type": "practice",
@@ -25234,7 +25235,7 @@
       "air_date": null,
       "question_text": "Which of these people was awarded the Nobel Prize in Chemistry in 2025?",
       "options": [
-        "John M. Martinis",
+        "John Clarke",
         "Shimon Sakaguchi",
         "Susumu Kitagawa",
         "Fred Ramsdell"
@@ -25269,10 +25270,10 @@
       "air_date": null,
       "question_text": "Which of these people was awarded the Nobel Prize in Physiology or Medicine in 2025?",
       "options": [
-        "Kensō Soai",
-        "Shimon Sakaguchi",
         "Henri B. Kagan",
-        "John Clarke"
+        "Shimon Sakaguchi",
+        "Francis Halzen",
+        "Susumu Kitagawa"
       ],
       "correct_option_index": 1,
       "question_type": "practice",
@@ -25304,9 +25305,9 @@
       "air_date": null,
       "question_text": "Which of these people was awarded the Nobel Prize in Physiology or Medicine in 2025?",
       "options": [
-        "Henri B. Kagan",
-        "John Clarke",
-        "Michel Devoret",
+        "Francis Halzen",
+        "Susumu Kitagawa",
+        "Richard Robson",
         "Fred Ramsdell"
       ],
       "correct_option_index": 3,
@@ -25340,9 +25341,9 @@
       "question_text": "Which of these people was awarded the Nobel Prize in Physiology or Medicine in 2025?",
       "options": [
         "Mary E. Brunkow",
-        "John M. Martinis",
-        "Susumu Kitagawa",
-        "Richard Robson"
+        "Omar M. Yaghi",
+        "Michel Devoret",
+        "John M. Martinis"
       ],
       "correct_option_index": 0,
       "question_type": "practice",
@@ -30916,7 +30917,7 @@
       "air_date": null,
       "question_text": "What is the capital of Manipur?",
       "options": [
-        "Gangtok",
+        "Itanagar",
         "Imphal",
         "Shillong",
         "Agartala"
@@ -30950,9 +30951,9 @@
       "air_date": null,
       "question_text": "What is the capital of Meghalaya?",
       "options": [
-        "Bhubaneswar",
-        "Srivijayapuram",
-        "Agartala",
+        "Chennai",
+        "Lucknow",
+        "Dispur",
         "Shillong"
       ],
       "correct_option_index": 3,
@@ -30984,10 +30985,10 @@
       "air_date": null,
       "question_text": "What is the capital of West Bengal?",
       "options": [
-        "Imphal",
-        "Shillong",
+        "Agartala",
+        "Jaipur",
         "Kolkata",
-        "Agartala"
+        "Hyderabad"
       ],
       "correct_option_index": 2,
       "question_type": "practice",
@@ -31018,10 +31019,10 @@
       "air_date": null,
       "question_text": "What is the capital of Tripura?",
       "options": [
-        "Chandigarh",
-        "Bhubaneswar",
+        "Thiruvananthapuram",
+        "Itanagar",
         "Agartala",
-        "Srivijayapuram"
+        "Shillong"
       ],
       "correct_option_index": 2,
       "question_type": "practice",
@@ -31052,10 +31053,10 @@
       "air_date": null,
       "question_text": "What is the capital of Rajasthan?",
       "options": [
-        "Kolkata",
-        "Chennai",
+        "Shimla",
+        "Ranchi",
         "Jaipur",
-        "Lucknow"
+        "Bhopal"
       ],
       "correct_option_index": 2,
       "question_type": "practice",
@@ -31086,10 +31087,10 @@
       "air_date": null,
       "question_text": "What is the capital of Tamil Nadu?",
       "options": [
-        "Lucknow",
+        "Gandhinagar",
         "Chennai",
-        "Gangtok",
-        "Mumbai"
+        "Thiruvananthapuram",
+        "Kolkata"
       ],
       "correct_option_index": 1,
       "question_type": "practice",
@@ -31120,9 +31121,9 @@
       "air_date": null,
       "question_text": "What is the capital of Uttar Pradesh?",
       "options": [
-        "Gangtok",
-        "Mumbai",
+        "Bhopal",
         "Imphal",
+        "Shillong",
         "Lucknow"
       ],
       "correct_option_index": 3,
@@ -56824,10 +56825,10 @@
       "air_date": null,
       "question_text": "In which Indian state or union territory is “Varkala Beach” located?",
       "options": [
-        "Manipur",
-        "Bihar",
+        "Tamil Nadu",
+        "Odisha",
         "Kerala",
-        "Telangana"
+        "Karnataka"
       ],
       "correct_option_index": 2,
       "question_type": "practice",
@@ -56961,9 +56962,9 @@
       "question_text": "In which Indian state or union territory is “Pushpagiri Wildlife Sanctuary” located?",
       "options": [
         "Karnataka",
-        "Uttarakhand",
-        "Manipur",
-        "Maharashtra"
+        "Kerala",
+        "Odisha",
+        "Tamil Nadu"
       ],
       "correct_option_index": 0,
       "question_type": "practice",
@@ -56994,9 +56995,9 @@
       "air_date": null,
       "question_text": "In which Indian state or union territory is “St Thomas Fort” located?",
       "options": [
+        "Odisha",
+        "Karnataka",
         "Tamil Nadu",
-        "Uttarakhand",
-        "Maharashtra",
         "Kerala"
       ],
       "correct_option_index": 3,
@@ -57029,9 +57030,9 @@
       "question_text": "In which Indian state or union territory is “Kudremukh National Park” located?",
       "options": [
         "Karnataka",
+        "Tamil Nadu",
         "Kerala",
-        "Uttar Pradesh",
-        "Assam"
+        "Odisha"
       ],
       "correct_option_index": 0,
       "question_type": "practice",
@@ -57130,10 +57131,10 @@
       "air_date": null,
       "question_text": "In which Indian state or union territory is “Bhitarkanika Mangroves” located?",
       "options": [
-        "West Bengal",
-        "Uttar Pradesh",
+        "Kerala",
+        "Karnataka",
         "Odisha",
-        "Himachal Pradesh"
+        "Tamil Nadu"
       ],
       "correct_option_index": 2,
       "question_type": "practice",
@@ -67908,10 +67909,10 @@
       "air_date": null,
       "question_text": "Which currency is associated with Guyana?",
       "options": [
-        "paʻanga",
+        "dinar",
         "dollar",
-        "vatus",
-        "guaraní"
+        "colón",
+        "córdoba"
       ],
       "correct_option_index": 1,
       "question_type": "practice",
@@ -67942,9 +67943,9 @@
       "air_date": null,
       "question_text": "Which currency is associated with Ecuador?",
       "options": [
-        "franc",
-        "rupee",
-        "paʻanga",
+        "quetzal",
+        "lempira",
+        "dinar",
         "dollar"
       ],
       "correct_option_index": 3,
@@ -67977,9 +67978,9 @@
       "question_text": "Which currency is associated with Colombia?",
       "options": [
         "peso",
-        "kina",
-        "franc",
-        "rupee"
+        "som",
+        "kip",
+        "pound"
       ],
       "correct_option_index": 0,
       "question_type": "practice",
@@ -68010,9 +68011,9 @@
       "air_date": null,
       "question_text": "Which currency is associated with Bolivia?",
       "options": [
-        "vatus",
-        "tālā",
-        "kina",
+        "quetzal",
+        "lempira",
+        "córdoba",
         "boliviano"
       ],
       "correct_option_index": 3,
@@ -68044,9 +68045,9 @@
       "air_date": null,
       "question_text": "Which currency is associated with Trinidad and Tobago?",
       "options": [
-        "rupee",
-        "paʻanga",
-        "vatus",
+        "som",
+        "kip",
+        "shekel",
         "dollar"
       ],
       "correct_option_index": 3,
@@ -68079,9 +68080,9 @@
       "question_text": "Which currency is associated with Saint Vincent and the Grenadines?",
       "options": [
         "dollar",
-        "paʻanga",
-        "vatus",
-        "guaraní"
+        "kip",
+        "shekel",
+        "gourde"
       ],
       "correct_option_index": 0,
       "question_type": "practice",
@@ -68112,10 +68113,10 @@
       "air_date": null,
       "question_text": "Which currency is associated with Saint Lucia?",
       "options": [
-        "franc",
-        "rupee",
+        "boliviano",
+        "som",
         "dollar",
-        "paʻanga"
+        "kip"
       ],
       "correct_option_index": 2,
       "question_type": "practice",
@@ -68146,10 +68147,10 @@
       "air_date": null,
       "question_text": "Which currency is associated with Saint Kitts and Nevis?",
       "options": [
-        "vatus",
+        "shekel",
         "dollar",
-        "guaraní",
-        "tālā"
+        "gourde",
+        "quetzal"
       ],
       "correct_option_index": 1,
       "question_type": "practice",
@@ -68195,7 +68196,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q766",
-      "source_accessed_at": "2026-12-21",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "world",
         "country",
@@ -68229,7 +68230,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q769",
-      "source_accessed_at": "2026-12-21",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "world",
         "country",
@@ -68263,7 +68264,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q774",
-      "source_accessed_at": "2026-12-21",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "world",
         "country",
@@ -70696,9 +70697,9 @@
       "air_date": null,
       "question_text": "With which sport is Mir Sultan Khan associated?",
       "options": [
-        "volleyball",
-        "table tennis",
+        "badminton",
         "field hockey",
+        "table tennis",
         "chess"
       ],
       "correct_option_index": 3,
@@ -70730,9 +70731,9 @@
       "air_date": null,
       "question_text": "With which sport is Ajinkya Rahane associated?",
       "options": [
-        "volleyball",
-        "table tennis",
-        "field hockey",
+        "wrestling",
+        "athletics",
+        "badminton",
         "cricket"
       ],
       "correct_option_index": 3,
@@ -70779,7 +70780,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q142613",
-      "source_accessed_at": "2026-12-22",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "athlete",
@@ -70813,7 +70814,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q16225109",
-      "source_accessed_at": "2026-12-22",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "athlete",
@@ -70847,7 +70848,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1706514",
-      "source_accessed_at": "2026-12-22",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "athlete",
@@ -70881,7 +70882,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q17421761",
-      "source_accessed_at": "2026-12-22",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "athlete",
@@ -70915,7 +70916,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1756148",
-      "source_accessed_at": "2026-12-22",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "athlete",
@@ -70949,7 +70950,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q18705305",
-      "source_accessed_at": "2026-12-22",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "athlete",
@@ -70983,7 +70984,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q21622838",
-      "source_accessed_at": "2026-12-22",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "athlete",
@@ -71017,7 +71018,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q2508461",
-      "source_accessed_at": "2026-12-22",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "athlete",
@@ -71051,7 +71052,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q2745297",
-      "source_accessed_at": "2026-12-22",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "athlete",
@@ -71085,7 +71086,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q3177430",
-      "source_accessed_at": "2026-12-22",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "athlete",
@@ -71119,7 +71120,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q33082994",
-      "source_accessed_at": "2026-12-22",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "athlete",
@@ -71153,7 +71154,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q465036",
-      "source_accessed_at": "2026-12-22",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "athlete",
@@ -71187,7 +71188,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q4699794",
-      "source_accessed_at": "2026-12-22",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "athlete",
@@ -71221,7 +71222,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q4806202",
-      "source_accessed_at": "2026-12-22",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "athlete",
@@ -71255,7 +71256,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q6919076",
-      "source_accessed_at": "2026-12-22",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "athlete",
@@ -71289,7 +71290,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q7245925",
-      "source_accessed_at": "2026-12-22",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "athlete",
@@ -71323,7 +71324,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q7416173",
-      "source_accessed_at": "2026-12-22",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "athlete",
@@ -71391,7 +71392,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q971475",
-      "source_accessed_at": "2026-12-22",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "athlete",
@@ -71425,7 +71426,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q10233",
-      "source_accessed_at": "2026-12-22",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "athlete",
@@ -71867,7 +71868,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q627",
-      "source_accessed_at": "2026-12-22",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "science",
         "chemistry",
@@ -71901,7 +71902,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q629",
-      "source_accessed_at": "2026-12-22",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "science",
         "chemistry",
@@ -71935,7 +71936,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q650",
-      "source_accessed_at": "2026-12-22",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "science",
         "chemistry",
@@ -71969,7 +71970,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q654",
-      "source_accessed_at": "2026-12-22",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "science",
         "chemistry",
@@ -72003,7 +72004,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q658",
-      "source_accessed_at": "2026-12-22",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "science",
         "chemistry",
@@ -72037,7 +72038,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q660",
-      "source_accessed_at": "2026-12-22",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "science",
         "chemistry",
@@ -72071,7 +72072,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q663",
-      "source_accessed_at": "2026-12-22",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "science",
         "chemistry",
@@ -72105,7 +72106,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q670",
-      "source_accessed_at": "2026-12-22",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "science",
         "chemistry",
@@ -72139,7 +72140,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q671",
-      "source_accessed_at": "2026-12-22",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "science",
         "chemistry",
@@ -72173,7 +72174,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q674",
-      "source_accessed_at": "2026-12-22",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "science",
         "chemistry",
@@ -72207,7 +72208,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q677",
-      "source_accessed_at": "2026-12-22",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "science",
         "chemistry",
@@ -72241,7 +72242,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q682",
-      "source_accessed_at": "2026-12-22",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "science",
         "chemistry",
@@ -72275,7 +72276,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q688",
-      "source_accessed_at": "2026-12-22",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "science",
         "chemistry",
@@ -72309,7 +72310,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q696",
-      "source_accessed_at": "2026-12-22",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "science",
         "chemistry",
@@ -72343,7 +72344,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q703",
-      "source_accessed_at": "2026-12-22",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "science",
         "chemistry",
@@ -72377,7 +72378,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q706",
-      "source_accessed_at": "2026-12-22",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "science",
         "chemistry",
@@ -72411,7 +72412,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q708",
-      "source_accessed_at": "2026-12-22",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "science",
         "chemistry",
@@ -72445,7 +72446,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q713",
-      "source_accessed_at": "2026-12-22",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "science",
         "chemistry",
@@ -72479,7 +72480,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q716",
-      "source_accessed_at": "2026-12-22",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "science",
         "chemistry",
@@ -72513,7 +72514,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q722",
-      "source_accessed_at": "2026-12-22",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "science",
         "chemistry",
@@ -72547,7 +72548,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q725",
-      "source_accessed_at": "2026-12-22",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "science",
         "chemistry",
@@ -72581,7 +72582,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q731",
-      "source_accessed_at": "2026-12-22",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "science",
         "chemistry",
@@ -72615,7 +72616,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q737",
-      "source_accessed_at": "2026-12-22",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "science",
         "chemistry",
@@ -72649,7 +72650,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q740",
-      "source_accessed_at": "2026-12-22",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "science",
         "chemistry",
@@ -79332,9 +79333,9 @@
       "air_date": null,
       "question_text": "Who directed the Indian film “Madhumati”?",
       "options": [
-        "Shyam Benegal",
-        "Neeraj Ghaywan",
-        "K. S. Adhiyaman",
+        "Naresh Malhotra",
+        "Gurinder Chadha",
+        "Dharmesh Darshan",
         "Bimal Roy"
       ],
       "correct_option_index": 3,
@@ -79347,7 +79348,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q3764866",
-      "source_accessed_at": "2026-12-20",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "film",
@@ -79672,9 +79673,9 @@
       "air_date": null,
       "question_text": "Who directed the Indian film “Guide”?",
       "options": [
-        "J. P. Dutta",
-        "Indra Kumar",
-        "Aditya Dhar",
+        "Shree Narayan Singh",
+        "Mastan Alibhai Burmawalla",
+        "Ketan Mehta",
         "Vijay Anand"
       ],
       "correct_option_index": 3,
@@ -79687,7 +79688,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q848664",
-      "source_accessed_at": "2026-12-20",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "film",
@@ -80251,9 +80252,9 @@
       "question_text": "Who directed the Indian film “Kaal”?",
       "options": [
         "Soham Shah",
-        "Anees Bazmee",
-        "Nikhil Advani",
-        "ARUN NAYAK AK"
+        "Ketan Mehta",
+        "Rajiv Mehra",
+        "J. P. Dutta"
       ],
       "correct_option_index": 0,
       "question_type": "practice",
@@ -80318,9 +80319,9 @@
       "air_date": null,
       "question_text": "Who directed the Indian film “Hum Tumhare Hain Sanam”?",
       "options": [
-        "Yash Chopra",
-        "Hema Malini",
-        "Indra Kumar",
+        "Mastan Alibhai Burmawalla",
+        "Ram Gopal Varma",
+        "Rituparno Ghosh",
         "K. S. Adhiyaman"
       ],
       "correct_option_index": 3,
@@ -80352,10 +80353,10 @@
       "air_date": null,
       "question_text": "Who directed the Indian film “Kaagaz Ke Phool”?",
       "options": [
-        "ARUN NAYAK AK",
+        "Leslee Udwin",
         "Guru Dutt",
-        "Prakash Mehra",
-        "Shyam Benegal"
+        "Anees Bazmee",
+        "Neeraj Pandey"
       ],
       "correct_option_index": 1,
       "question_type": "practice",
@@ -80386,10 +80387,10 @@
       "air_date": null,
       "question_text": "Who directed the Indian film “Mangal Pandey: The Rising”?",
       "options": [
-        "R. Balki",
-        "Advait Chandan",
+        "Ashutosh Gowariker",
+        "Vidhu Vinod Chopra",
         "Ketan Mehta",
-        "Abbas Tyrewala"
+        "Khwaja Ahmad Abbas"
       ],
       "correct_option_index": 2,
       "question_type": "practice",
@@ -80454,10 +80455,10 @@
       "air_date": null,
       "question_text": "Who directed the Indian film “M.S.Dhoni : The Untold Story”?",
       "options": [
-        "Abbas Tyrewala",
+        "Gurinder Chadha",
         "Neeraj Pandey",
-        "Neeraj Ghaywan",
-        "Zoya Akhtar"
+        "Soham Shah",
+        "Dharmesh Darshan"
       ],
       "correct_option_index": 1,
       "question_type": "practice",
@@ -80522,10 +80523,10 @@
       "air_date": null,
       "question_text": "Who directed the Indian film “Ram Jaane”?",
       "options": [
-        "Naresh Malhotra",
+        "Lokesh Kanagaraj",
         "Rajiv Mehra",
-        "Gurinder Chadha",
-        "Dharmesh Darshan"
+        "Chaitanya Tamhane",
+        "Sidharth Malhotra"
       ],
       "correct_option_index": 1,
       "question_type": "practice",
@@ -80537,7 +80538,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1974609",
-      "source_accessed_at": "2026-12-20",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "film",
@@ -80556,10 +80557,10 @@
       "air_date": null,
       "question_text": "Who directed the Indian film “Masaan”?",
       "options": [
-        "Anees Bazmee",
+        "Shree Narayan Singh",
         "Neeraj Ghaywan",
-        "Ketan Mehta",
-        "Rajiv Mehra"
+        "Bimal Roy",
+        "Sukumar"
       ],
       "correct_option_index": 1,
       "question_type": "practice",
@@ -80571,7 +80572,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q19824662",
-      "source_accessed_at": "2026-12-20",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "film",
@@ -80590,9 +80591,9 @@
       "air_date": null,
       "question_text": "Who directed the Indian film “LOC Kargil”?",
       "options": [
-        "Khwaja Ahmad Abbas",
-        "Shree Narayan Singh",
-        "Ketan Mehta",
+        "Chaitanya Tamhane",
+        "Sidharth Malhotra",
+        "Madhur Bhandarkar",
         "J. P. Dutta"
       ],
       "correct_option_index": 3,
@@ -80605,7 +80606,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q2009584",
-      "source_accessed_at": "2026-12-20",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "film",
@@ -80624,10 +80625,10 @@
       "air_date": null,
       "question_text": "Who directed the Indian film “Dhadkan”?",
       "options": [
-        "Anees Bazmee",
+        "Sukumar",
         "Dharmesh Darshan",
-        "Ketan Mehta",
-        "Rajiv Mehra"
+        "Mastan Alibhai Burmawalla",
+        "Lokesh Kanagaraj"
       ],
       "correct_option_index": 1,
       "question_type": "practice",
@@ -80639,7 +80640,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q2059136",
-      "source_accessed_at": "2026-12-20",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "film",
@@ -80659,9 +80660,9 @@
       "question_text": "Who directed the Indian film “Company”?",
       "options": [
         "Ram Gopal Varma",
-        "Aziz Mirza",
-        "Mohit Suri",
-        "Guru Dutt"
+        "Rajkumar Santoshi",
+        "David Dhawan",
+        "Mansoor Khan"
       ],
       "correct_option_index": 0,
       "question_type": "practice",
@@ -80673,7 +80674,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q225093",
-      "source_accessed_at": "2026-12-20",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "film",
@@ -80692,9 +80693,9 @@
       "air_date": null,
       "question_text": "Who directed the Indian film “Will You Marry Me?”?",
       "options": [
-        "Vidhu Vinod Chopra",
-        "Khwaja Ahmad Abbas",
-        "Shree Narayan Singh",
+        "Madhur Bhandarkar",
+        "Nelson Dilipkumar",
+        "Rajkumar Santoshi",
         "David Dhawan"
       ],
       "correct_option_index": 3,
@@ -80707,7 +80708,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q232032",
-      "source_accessed_at": "2026-12-20",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "film",
@@ -80726,9 +80727,9 @@
       "air_date": null,
       "question_text": "Who directed the Indian film “Housefull”?",
       "options": [
-        "Nelson Dilipkumar",
-        "Rajkumar Santoshi",
-        "Ashutosh Gowariker",
+        "Siddharth Anand",
+        "Naresh Malhotra",
+        "Gurinder Chadha",
         "Sajid Khan"
       ],
       "correct_option_index": 3,
@@ -80741,7 +80742,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q2486237",
-      "source_accessed_at": "2026-12-20",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "film",
@@ -80760,10 +80761,10 @@
       "air_date": null,
       "question_text": "Who directed the Indian film “Toilet - Ek Prem Katha”?",
       "options": [
-        "Mansoor Khan",
+        "Madhur Bhandarkar",
         "Shree Narayan Singh",
-        "Satyajit Ray",
-        "Sanjay Gupta"
+        "Nelson Dilipkumar",
+        "Rajkumar Santoshi"
       ],
       "correct_option_index": 1,
       "question_type": "practice",
@@ -80775,7 +80776,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q28180128",
-      "source_accessed_at": "2026-12-20",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "film",
@@ -80829,9 +80830,9 @@
       "question_text": "Who directed the Indian film “Bhumika”?",
       "options": [
         "Shyam Benegal",
-        "Satyajit Ray",
-        "Sanjay Gupta",
-        "Mahesh Bhatt"
+        "Sidharth Malhotra",
+        "Bimal Roy",
+        "Madhur Bhandarkar"
       ],
       "correct_option_index": 0,
       "question_type": "practice",
@@ -80843,7 +80844,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q2900709",
-      "source_accessed_at": "2026-12-20",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "film",
@@ -80863,9 +80864,9 @@
       "question_text": "Who directed the Indian film “Hichki”?",
       "options": [
         "Sidharth Malhotra",
-        "Gurinder Chadha",
-        "Neeraj Ghaywan",
-        "Neeraj Pandey"
+        "Shree Narayan Singh",
+        "Rituparno Ghosh",
+        "Siddharth Anand"
       ],
       "correct_option_index": 0,
       "question_type": "practice",
@@ -80877,7 +80878,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q29467155",
-      "source_accessed_at": "2026-12-20",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "film",
@@ -80998,9 +80999,9 @@
       "air_date": null,
       "question_text": "Who directed the Indian film “Raincoat”?",
       "options": [
-        "Naresh Malhotra",
-        "Gurinder Chadha",
-        "Neeraj Ghaywan",
+        "Mansoor Khan",
+        "Satyajit Ray",
+        "Ashutosh Gowariker",
         "Rituparno Ghosh"
       ],
       "correct_option_index": 3,
@@ -81013,7 +81014,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q378921",
-      "source_accessed_at": "2026-12-20",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "film",
@@ -81032,10 +81033,10 @@
       "air_date": null,
       "question_text": "Who directed the Indian film “The Stranger”?",
       "options": [
-        "Vijay Anand",
-        "Indra Kumar",
+        "Vidhu Vinod Chopra",
+        "Khwaja Ahmad Abbas",
         "Satyajit Ray",
-        "Aditya Dhar"
+        "Shree Narayan Singh"
       ],
       "correct_option_index": 2,
       "question_type": "practice",
@@ -81047,7 +81048,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q390467",
-      "source_accessed_at": "2026-12-20",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "film",
@@ -81081,7 +81082,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q50624631",
-      "source_accessed_at": "2026-12-20",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "film",
@@ -81100,9 +81101,9 @@
       "air_date": null,
       "question_text": "Who directed the Indian film “Eklavya: The Royal Guard”?",
       "options": [
-        "Sajid Khan",
-        "Aziz Mirza",
-        "Mohit Suri",
+        "Rajkumar Santoshi",
+        "Dharmesh Darshan",
+        "Lokesh Kanagaraj",
         "Vidhu Vinod Chopra"
       ],
       "correct_option_index": 3,
@@ -81115,7 +81116,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q542698",
-      "source_accessed_at": "2026-12-20",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "film",
@@ -81169,9 +81170,9 @@
       "question_text": "Who directed the Indian film “Salaam Namaste”?",
       "options": [
         "Siddharth Anand",
-        "Ramesh Sippy",
-        "M. F. Husain",
-        "Rohit Dhawan"
+        "Dharmesh Darshan",
+        "Lokesh Kanagaraj",
+        "Neeraj Pandey"
       ],
       "correct_option_index": 0,
       "question_type": "practice",
@@ -81183,7 +81184,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q737318",
-      "source_accessed_at": "2026-12-20",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "film",
@@ -81202,10 +81203,10 @@
       "air_date": null,
       "question_text": "Who directed the Indian film “Shootout at Wadala”?",
       "options": [
-        "Mohit Suri",
-        "K. S. Adhiyaman",
+        "Mahesh Bhatt",
+        "Ramesh Sippy",
         "Sanjay Gupta",
-        "Guru Dutt"
+        "M. F. Husain"
       ],
       "correct_option_index": 2,
       "question_type": "practice",
@@ -81217,7 +81218,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q7501068",
-      "source_accessed_at": "2026-12-20",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "film",
@@ -81236,10 +81237,10 @@
       "air_date": null,
       "question_text": "Who directed the Indian film “1: Nenokkadine”?",
       "options": [
-        "Sajid Khan",
-        "Aziz Mirza",
+        "Mahesh Bhatt",
+        "Ramesh Sippy",
         "Sukumar",
-        "Mohit Suri"
+        "M. F. Husain"
       ],
       "correct_option_index": 2,
       "question_type": "practice",
@@ -81251,7 +81252,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q7635909",
-      "source_accessed_at": "2026-12-20",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "film",
@@ -81270,9 +81271,9 @@
       "air_date": null,
       "question_text": "Who directed the Indian film “Master”?",
       "options": [
-        "Guru Dutt",
-        "Bimal Roy",
-        "Sukumar",
+        "Rajkumar Santoshi",
+        "Naresh Malhotra",
+        "Gurinder Chadha",
         "Lokesh Kanagaraj"
       ],
       "correct_option_index": 3,
@@ -81285,7 +81286,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q83490910",
-      "source_accessed_at": "2026-12-20",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "film",
@@ -81338,10 +81339,10 @@
       "air_date": null,
       "question_text": "Who directed the Indian film “Page 3”?",
       "options": [
-        "Mohit Suri",
+        "M. F. Husain",
         "Madhur Bhandarkar",
-        "Guru Dutt",
-        "Bimal Roy"
+        "Rohit Dhawan",
+        "Leslee Udwin"
       ],
       "correct_option_index": 1,
       "question_type": "practice",
@@ -81353,7 +81354,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q897477",
-      "source_accessed_at": "2026-12-20",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "film",
@@ -81372,10 +81373,10 @@
       "air_date": null,
       "question_text": "Who directed the Indian film “Dil”?",
       "options": [
-        "Rohit Dhawan",
-        "Leslee Udwin",
+        "Rajiv Mehra",
+        "J. P. Dutta",
         "Indra Kumar",
-        "Anees Bazmee"
+        "Vijay Anand"
       ],
       "correct_option_index": 2,
       "question_type": "practice",
@@ -81387,7 +81388,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q905399",
-      "source_accessed_at": "2026-12-20",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "film",
@@ -81406,10 +81407,10 @@
       "air_date": null,
       "question_text": "Who directed the Indian film “Chaahat”?",
       "options": [
-        "K. S. Adhiyaman",
-        "Guru Dutt",
+        "Leslee Udwin",
+        "Anees Bazmee",
         "Mahesh Bhatt",
-        "Ram Gopal Varma"
+        "Ketan Mehta"
       ],
       "correct_option_index": 2,
       "question_type": "practice",
@@ -81421,7 +81422,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1058193",
-      "source_accessed_at": "2026-12-20",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "film",
@@ -81440,9 +81441,9 @@
       "air_date": null,
       "question_text": "Who directed the Indian film “Jailer”?",
       "options": [
-        "Naresh Malhotra",
-        "Gurinder Chadha",
-        "Neeraj Ghaywan",
+        "J. P. Dutta",
+        "Vijay Anand",
+        "Indra Kumar",
         "Nelson Dilipkumar"
       ],
       "correct_option_index": 3,
@@ -81455,7 +81456,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q113625011",
-      "source_accessed_at": "2026-12-20",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "film",
@@ -81508,10 +81509,10 @@
       "air_date": null,
       "question_text": "Who directed the Indian film “Lajja”?",
       "options": [
-        "Aditya Dhar",
+        "Anees Bazmee",
         "Rajkumar Santoshi",
-        "Sajid Khan",
-        "Aziz Mirza"
+        "Ketan Mehta",
+        "Rajiv Mehra"
       ],
       "correct_option_index": 1,
       "question_type": "practice",
@@ -81523,7 +81524,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1163010",
-      "source_accessed_at": "2026-12-20",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "film",
@@ -81543,9 +81544,9 @@
       "question_text": "Who directed the Indian film “Leo”?",
       "options": [
         "Lokesh Kanagaraj",
-        "Khwaja Ahmad Abbas",
-        "Neeraj Pandey",
-        "Shree Narayan Singh"
+        "Shree Narayan Singh",
+        "Shyam Benegal",
+        "David Dhawan"
       ],
       "correct_option_index": 0,
       "question_type": "practice",
@@ -81557,7 +81558,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q116536092",
-      "source_accessed_at": "2026-12-20",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "film",
@@ -81746,10 +81747,10 @@
       "air_date": null,
       "question_text": "Who directed the Indian film “Yes Boss”?",
       "options": [
-        "Mansoor Khan",
+        "Siddharth Anand",
         "Aziz Mirza",
-        "Satyajit Ray",
-        "Sanjay Gupta"
+        "Naresh Malhotra",
+        "Gurinder Chadha"
       ],
       "correct_option_index": 1,
       "question_type": "practice",
@@ -81761,7 +81762,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1423563",
-      "source_accessed_at": "2026-12-20",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "film",
@@ -81781,9 +81782,9 @@
       "question_text": "Who directed the Indian film “Zamaana Deewana”?",
       "options": [
         "Ramesh Sippy",
-        "Chaitanya Tamhane",
-        "Sidharth Malhotra",
-        "Sukumar"
+        "Indra Kumar",
+        "Aditya Dhar",
+        "Soham Shah"
       ],
       "correct_option_index": 0,
       "question_type": "practice",
@@ -81795,7 +81796,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q145331",
-      "source_accessed_at": "2026-12-20",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "film",
@@ -81814,9 +81815,9 @@
       "air_date": null,
       "question_text": "Who directed the Indian film “Ek Villain”?",
       "options": [
-        "Sanjay Gupta",
-        "Mahesh Bhatt",
-        "Ramesh Sippy",
+        "K. S. Adhiyaman",
+        "Ram Gopal Varma",
+        "Rituparno Ghosh",
         "Mohit Suri"
       ],
       "correct_option_index": 3,
@@ -81829,7 +81830,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q16255225",
-      "source_accessed_at": "2026-12-20",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "film",
@@ -81849,9 +81850,9 @@
       "question_text": "Who directed the Indian film “Mohenjo Daro”?",
       "options": [
         "Ashutosh Gowariker",
-        "Sajid Khan",
-        "Aziz Mirza",
-        "Mohit Suri"
+        "M. F. Husain",
+        "Rohit Dhawan",
+        "Leslee Udwin"
       ],
       "correct_option_index": 0,
       "question_type": "practice",
@@ -81863,7 +81864,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q18128126",
-      "source_accessed_at": "2026-12-20",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "film",
@@ -81883,9 +81884,9 @@
       "question_text": "Who directed the Indian film “Gaja Gamini”?",
       "options": [
         "M. F. Husain",
-        "Rituparno Ghosh",
-        "Siddharth Anand",
-        "Naresh Malhotra"
+        "J. P. Dutta",
+        "Shyam Benegal",
+        "Vijay Anand"
       ],
       "correct_option_index": 0,
       "question_type": "practice",
@@ -81897,7 +81898,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q187863",
-      "source_accessed_at": "2026-12-20",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "film",
@@ -81916,9 +81917,9 @@
       "air_date": null,
       "question_text": "Who directed the Indian film “Dishoom”?",
       "options": [
-        "David Dhawan",
-        "Mansoor Khan",
-        "Satyajit Ray",
+        "Shyam Benegal",
+        "Vijay Anand",
+        "Indra Kumar",
         "Rohit Dhawan"
       ],
       "correct_option_index": 3,
@@ -81931,7 +81932,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q18890293",
-      "source_accessed_at": "2026-12-20",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "film",
@@ -81950,10 +81951,10 @@
       "air_date": null,
       "question_text": "Who directed the Indian film “India's Daughter”?",
       "options": [
-        "Aditya Dhar",
-        "Neeraj Ghaywan",
+        "Satyajit Ray",
+        "Sanjay Gupta",
         "Leslee Udwin",
-        "Sajid Khan"
+        "Mahesh Bhatt"
       ],
       "correct_option_index": 2,
       "question_type": "practice",
@@ -81965,7 +81966,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q19409509",
-      "source_accessed_at": "2026-12-20",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "film",
@@ -81984,9 +81985,9 @@
       "air_date": null,
       "question_text": "Who directed the Indian film “Court”?",
       "options": [
-        "Shree Narayan Singh",
-        "Rituparno Ghosh",
-        "Siddharth Anand",
+        "Vidhu Vinod Chopra",
+        "Lokesh Kanagaraj",
+        "Khwaja Ahmad Abbas",
         "Chaitanya Tamhane"
       ],
       "correct_option_index": 3,
@@ -81999,7 +82000,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q19891224",
-      "source_accessed_at": "2026-12-20",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "film",
@@ -82018,10 +82019,10 @@
       "air_date": null,
       "question_text": "Who directed the Indian film “Singh Is Kinng”?",
       "options": [
-        "Priyadarshan",
+        "Sanjay Gupta",
         "Anees Bazmee",
-        "Reema Kagti",
-        "Amit Masurkar"
+        "Mahesh Bhatt",
+        "Ramesh Sippy"
       ],
       "correct_option_index": 1,
       "question_type": "practice",
@@ -82033,7 +82034,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q2007104",
-      "source_accessed_at": "2026-12-21",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "film",
@@ -82052,10 +82053,10 @@
       "air_date": null,
       "question_text": "Who directed the Indian film “Yeh Dillagi”?",
       "options": [
-        "Praveen Nischol",
+        "Vijay Anand",
         "Naresh Malhotra",
-        "Shashanka Ghosh",
-        "Anurag Kashyap"
+        "Indra Kumar",
+        "Aditya Dhar"
       ],
       "correct_option_index": 1,
       "question_type": "practice",
@@ -82067,7 +82068,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q2066387",
-      "source_accessed_at": "2026-12-21",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "film",
@@ -82086,10 +82087,10 @@
       "air_date": null,
       "question_text": "Who directed the Indian film “Viceroy's House”?",
       "options": [
-        "Shashanka Ghosh",
-        "Anurag Kashyap",
+        "Sajid Khan",
+        "Aziz Mirza",
         "Gurinder Chadha",
-        "Maneesh Sharma"
+        "Mohit Suri"
       ],
       "correct_option_index": 2,
       "question_type": "practice",
@@ -82101,7 +82102,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q20950016",
-      "source_accessed_at": "2026-12-21",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "film",
@@ -82120,10 +82121,10 @@
       "air_date": null,
       "question_text": "Who directed the Indian film “Housefull 2”?",
       "options": [
-        "Siddharth Anand",
+        "Neeraj Ghaywan",
         "Sajid Khan",
-        "Nagesh Kukunoor",
-        "Praveen Nischol"
+        "K. S. Adhiyaman",
+        "Ram Gopal Varma"
       ],
       "correct_option_index": 1,
       "question_type": "practice",
@@ -82135,7 +82136,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q219392",
-      "source_accessed_at": "2026-12-21",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "film",
@@ -82461,9 +82462,9 @@
       "question_text": "Who directed the Indian film “Jo Jeeta Wohi Sikandar”?",
       "options": [
         "Mansoor Khan",
-        "Neeraj Ghaywan",
-        "Sajid Khan",
-        "Aziz Mirza"
+        "Rohit Dhawan",
+        "Leslee Udwin",
+        "Anees Bazmee"
       ],
       "correct_option_index": 0,
       "question_type": "practice",
@@ -82475,7 +82476,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q3235297",
-      "source_accessed_at": "2026-12-20",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "film",
@@ -83277,9 +83278,9 @@
       "question_text": "What is the capital of Jamaica?",
       "options": [
         "Kingston",
-        "Port Vila",
-        "Ngerulmud",
-        "Palikir"
+        "Managua",
+        "Bishkek",
+        "Vientiane"
       ],
       "correct_option_index": 0,
       "question_type": "practice",
@@ -83310,9 +83311,9 @@
       "air_date": null,
       "question_text": "What is the capital of Grenada?",
       "options": [
-        "Guatemala City",
-        "St. John's",
-        "Port Vila",
+        "Naypyidaw",
+        "Kathmandu",
+        "Islamabad",
         "St. George's"
       ],
       "correct_option_index": 3,
@@ -83344,10 +83345,10 @@
       "air_date": null,
       "question_text": "What is the capital of Guatemala?",
       "options": [
-        "Amman",
+        "Riyadh",
         "Guatemala City",
-        "Malé",
-        "Doha"
+        "Amman",
+        "Malé"
       ],
       "correct_option_index": 1,
       "question_type": "practice",
@@ -83359,7 +83360,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q774",
-      "source_accessed_at": "2026-12-21",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "world",
         "country",
@@ -83393,7 +83394,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q778",
-      "source_accessed_at": "2026-12-21",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "world",
         "country",
@@ -83427,7 +83428,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q783",
-      "source_accessed_at": "2026-12-21",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "world",
         "country",
@@ -83461,7 +83462,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q784",
-      "source_accessed_at": "2026-12-21",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "world",
         "country",
@@ -83495,7 +83496,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q786",
-      "source_accessed_at": "2026-12-21",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "world",
         "country",
@@ -83529,7 +83530,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q790",
-      "source_accessed_at": "2026-12-21",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "world",
         "country",
@@ -83563,7 +83564,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q792",
-      "source_accessed_at": "2026-12-21",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "world",
         "country",
@@ -83582,9 +83583,9 @@
       "air_date": null,
       "question_text": "What is the capital of Iran?",
       "options": [
+        "Malé",
         "Doha",
         "Jerusalem",
-        "Vientiane",
         "Tehran"
       ],
       "correct_option_index": 3,
@@ -83597,7 +83598,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q794",
-      "source_accessed_at": "2026-12-21",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "world",
         "country",
@@ -83616,10 +83617,10 @@
       "air_date": null,
       "question_text": "What is the capital of Iraq?",
       "options": [
-        "Malé",
+        "St. John's",
         "Baghdad",
-        "Doha",
-        "Tegucigalpa"
+        "Malé",
+        "Doha"
       ],
       "correct_option_index": 1,
       "question_type": "practice",
@@ -83631,7 +83632,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q796",
-      "source_accessed_at": "2026-12-21",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "world",
         "country",
@@ -83650,9 +83651,9 @@
       "air_date": null,
       "question_text": "What is the capital of Costa Rica?",
       "options": [
+        "Tegucigalpa",
         "Panama City",
         "Amman",
-        "Kuwait City",
         "San José"
       ],
       "correct_option_index": 3,
@@ -83665,7 +83666,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q800",
-      "source_accessed_at": "2026-12-21",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "world",
         "country",
@@ -83699,7 +83700,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q801",
-      "source_accessed_at": "2026-12-21",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "world",
         "country",
@@ -83733,7 +83734,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q804",
-      "source_accessed_at": "2026-12-21",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "world",
         "country",
@@ -83754,8 +83755,8 @@
       "options": [
         "Amman",
         "Bishkek",
-        "Kingston",
-        "San José"
+        "Colombo",
+        "Kingston"
       ],
       "correct_option_index": 0,
       "question_type": "practice",
@@ -83767,7 +83768,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q810",
-      "source_accessed_at": "2026-12-21",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "world",
         "country",
@@ -83786,10 +83787,10 @@
       "air_date": null,
       "question_text": "What is the capital of Nicaragua?",
       "options": [
-        "St. George's",
+        "Kuwait City",
         "Managua",
-        "San Salvador",
-        "Kuala Lumpur"
+        "St. George's",
+        "San Salvador"
       ],
       "correct_option_index": 1,
       "question_type": "practice",
@@ -83801,7 +83802,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q811",
-      "source_accessed_at": "2026-12-21",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "world",
         "country",
@@ -83820,9 +83821,9 @@
       "air_date": null,
       "question_text": "What is the capital of Kyrgyzstan?",
       "options": [
+        "St. John's",
         "Malé",
         "Doha",
-        "Tegucigalpa",
         "Bishkek"
       ],
       "correct_option_index": 3,
@@ -83835,7 +83836,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q813",
-      "source_accessed_at": "2026-12-21",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "world",
         "country",
@@ -83869,7 +83870,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q817",
-      "source_accessed_at": "2026-12-21",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "world",
         "country",
@@ -83888,10 +83889,10 @@
       "air_date": null,
       "question_text": "What is the capital of Laos?",
       "options": [
-        "St. George's",
+        "Colombo",
         "Vientiane",
-        "Nassau",
-        "Roseau"
+        "St. George's",
+        "Nassau"
       ],
       "correct_option_index": 1,
       "question_type": "practice",
@@ -83903,7 +83904,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q819",
-      "source_accessed_at": "2026-12-21",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "world",
         "country",
@@ -83922,8 +83923,8 @@
       "air_date": null,
       "question_text": "What is the capital of Lebanon?",
       "options": [
+        "Guatemala City",
         "Port-au-Prince",
-        "Sri Jayawardenepura Kotte",
         "Nassau",
         "Beirut"
       ],
@@ -83937,7 +83938,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q822",
-      "source_accessed_at": "2026-12-21",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "world",
         "country",
@@ -83971,7 +83972,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q826",
-      "source_accessed_at": "2026-12-21",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "world",
         "country",
@@ -83990,10 +83991,10 @@
       "air_date": null,
       "question_text": "What is the capital of Malaysia?",
       "options": [
-        "Bamako",
+        "Islamabad",
         "Kuala Lumpur",
-        "Luanda",
-        "Dodoma"
+        "Kingston",
+        "San José"
       ],
       "correct_option_index": 1,
       "question_type": "practice",
@@ -84005,7 +84006,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q833",
-      "source_accessed_at": "2026-12-21",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "world",
         "country",
@@ -84025,9 +84026,9 @@
       "question_text": "What is the capital of Myanmar?",
       "options": [
         "Naypyidaw",
-        "Hanoi",
-        "Seoul",
-        "Kabul"
+        "Kuala Lumpur",
+        "Muscat",
+        "Riyadh"
       ],
       "correct_option_index": 0,
       "question_type": "practice",
@@ -84039,7 +84040,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q836",
-      "source_accessed_at": "2026-12-21",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "world",
         "country",
@@ -84549,7 +84550,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q778",
-      "source_accessed_at": "2026-12-21",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "world",
         "country",
@@ -84583,7 +84584,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q781",
-      "source_accessed_at": "2026-12-21",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "world",
         "country",
@@ -84617,7 +84618,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q783",
-      "source_accessed_at": "2026-12-21",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "world",
         "country",
@@ -84651,7 +84652,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q784",
-      "source_accessed_at": "2026-12-21",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "world",
         "country",
@@ -84685,7 +84686,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q786",
-      "source_accessed_at": "2026-12-21",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "world",
         "country",
@@ -84719,7 +84720,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q790",
-      "source_accessed_at": "2026-12-21",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "world",
         "country",
@@ -84753,7 +84754,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q794",
-      "source_accessed_at": "2026-12-21",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "world",
         "country",
@@ -84787,7 +84788,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q796",
-      "source_accessed_at": "2026-12-21",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "world",
         "country",
@@ -84821,7 +84822,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q800",
-      "source_accessed_at": "2026-12-21",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "world",
         "country",
@@ -84855,7 +84856,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q801",
-      "source_accessed_at": "2026-12-21",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "world",
         "country",
@@ -84874,10 +84875,10 @@
       "air_date": null,
       "question_text": "Which currency is associated with Yemen?",
       "options": [
-        "rupee",
-        "riyal",
+        "colón",
+        "som",
         "rial",
-        "franc"
+        "kip"
       ],
       "correct_option_index": 2,
       "question_type": "practice",
@@ -84889,7 +84890,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q805",
-      "source_accessed_at": "2026-12-21",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "world",
         "country",
@@ -84909,9 +84910,9 @@
       "question_text": "Which currency is associated with Jordan?",
       "options": [
         "dinar",
-        "som",
-        "kip",
-        "rufiyaa"
+        "quetzal",
+        "lempira",
+        "córdoba"
       ],
       "correct_option_index": 0,
       "question_type": "practice",
@@ -84923,7 +84924,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q810",
-      "source_accessed_at": "2026-12-21",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "world",
         "country",
@@ -84942,10 +84943,10 @@
       "air_date": null,
       "question_text": "Which currency is associated with Nicaragua?",
       "options": [
-        "dollar",
+        "pound",
         "córdoba",
-        "shilling",
-        "dinar"
+        "peso",
+        "rial"
       ],
       "correct_option_index": 1,
       "question_type": "practice",
@@ -84957,7 +84958,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q811",
-      "source_accessed_at": "2026-12-21",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "world",
         "country",
@@ -91538,9 +91539,9 @@
       "air_date": null,
       "question_text": "Who directed the Indian film “The Home and the World”?",
       "options": [
-        "Nelson Dilipkumar",
-        "Rajkumar Santoshi",
-        "Ashutosh Gowariker",
+        "Aziz Mirza",
+        "Mohit Suri",
+        "K. S. Adhiyaman",
         "Satyajit Ray"
       ],
       "correct_option_index": 3,
@@ -91553,7 +91554,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q717188",
-      "source_accessed_at": "2026-12-20",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "film",
@@ -111973,9 +111974,9 @@
       "question_text": "In which country is the UNESCO World Heritage Site “Megalithic Temples of Malta” located?",
       "options": [
         "India",
-        "Kenya",
+        "Oman",
         "Malta",
-        "Belize"
+        "Serbia"
       ],
       "correct_option_index": 2,
       "question_type": "practice",
@@ -112143,9 +112144,9 @@
       "question_text": "In which country is the UNESCO World Heritage Site “Dougga” located?",
       "options": [
         "Tunisia",
-        "Germany",
-        "Belize",
-        "Canada"
+        "Philippines",
+        "Netherlands",
+        "Saudi Arabia"
       ],
       "correct_option_index": 0,
       "question_type": "practice",
@@ -112157,7 +112158,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q32378",
-      "source_accessed_at": "2026-12-12",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "world",
         "heritage",
@@ -112313,7 +112314,7 @@
       "question_text": "In which country is the UNESCO World Heritage Site “Augustusburg and Falkenlust Palaces” located?",
       "options": [
         "Germany",
-        "Italy",
+        "Kyrgyzstan",
         "Oman",
         "Madagascar"
       ],
@@ -112327,7 +112328,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q156292",
-      "source_accessed_at": "2026-12-12",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "world",
         "heritage",
@@ -112346,10 +112347,10 @@
       "air_date": null,
       "question_text": "In which country is the UNESCO World Heritage Site “Wieskirche” located?",
       "options": [
-        "Serbia",
+        "Colombia",
         "Germany",
-        "Sweden",
-        "Canada"
+        "Serbia",
+        "Sweden"
       ],
       "correct_option_index": 1,
       "question_type": "practice",
@@ -112361,7 +112362,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q156675",
-      "source_accessed_at": "2026-12-12",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "world",
         "heritage",
@@ -112380,10 +112381,10 @@
       "air_date": null,
       "question_text": "In which country is the UNESCO World Heritage Site “Maulbronn Monastery” located?",
       "options": [
+        "Canada",
         "Bulgaria",
-        "Panama",
         "Germany",
-        "Sri Lanka"
+        "Malta"
       ],
       "correct_option_index": 2,
       "question_type": "practice",
@@ -112395,7 +112396,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q157886",
-      "source_accessed_at": "2026-12-12",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "world",
         "heritage",
@@ -112414,9 +112415,9 @@
       "air_date": null,
       "question_text": "In which country is the UNESCO World Heritage Site “Stoclet Palace” located?",
       "options": [
+        "Colombia",
         "Serbia",
         "Sweden",
-        "Canada",
         "Belgium"
       ],
       "correct_option_index": 3,
@@ -112429,7 +112430,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q239028",
-      "source_accessed_at": "2026-12-12",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "world",
         "heritage",
@@ -112482,10 +112483,10 @@
       "air_date": null,
       "question_text": "In which country is the UNESCO World Heritage Site “Ambohimanga” located?",
       "options": [
-        "Panama",
-        "India",
+        "United Kingdom",
+        "Malta",
         "Madagascar",
-        "Italy"
+        "India"
       ],
       "correct_option_index": 2,
       "question_type": "practice",
@@ -112497,7 +112498,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q458167",
-      "source_accessed_at": "2026-12-12",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "world",
         "heritage",
@@ -112584,10 +112585,10 @@
       "air_date": null,
       "question_text": "In which country is the UNESCO World Heritage Site “Port Royal” located?",
       "options": [
-        "Canada",
+        "Sweden",
         "Jamaica",
-        "Bulgaria",
-        "Panama"
+        "Canada",
+        "Bulgaria"
       ],
       "correct_option_index": 1,
       "question_type": "practice",
@@ -112599,7 +112600,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q685357",
-      "source_accessed_at": "2026-12-12",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "world",
         "heritage",
@@ -112654,7 +112655,7 @@
       "options": [
         "Colombia",
         "Malta",
-        "Switzerland",
+        "El Salvador",
         "India"
       ],
       "correct_option_index": 0,
@@ -112686,10 +112687,10 @@
       "air_date": null,
       "question_text": "In which country is the UNESCO World Heritage Site “Sulaiman-Too” located?",
       "options": [
-        "Malta",
+        "Canada",
         "Kyrgyzstan",
-        "India",
-        "Kenya"
+        "United Kingdom",
+        "Malta"
       ],
       "correct_option_index": 1,
       "question_type": "practice",
@@ -112755,9 +112756,9 @@
       "question_text": "In which country is the UNESCO World Heritage Site “Joya de Cerén” located?",
       "options": [
         "El Salvador",
-        "Belize",
-        "Canada",
-        "Russia"
+        "India",
+        "Oman",
+        "Republic of Ireland"
       ],
       "correct_option_index": 0,
       "question_type": "practice",
@@ -112769,7 +112770,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q27985",
-      "source_accessed_at": "2026-12-12",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "world",
         "heritage",
@@ -112871,7 +112872,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q143042",
-      "source_accessed_at": "2026-12-12",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "world",
         "heritage",
@@ -113231,9 +113232,9 @@
       "question_text": "In which place was the Indian film director Bimal Roy born?",
       "options": [
         "Dhaka",
-        "Hyderabad",
-        "Tiruvalla",
-        "Jalandhar"
+        "Gorakhpur",
+        "Bengaluru",
+        "Prayagraj"
       ],
       "correct_option_index": 0,
       "question_type": "practice",
@@ -113265,9 +113266,9 @@
       "question_text": "In which place was the Indian politician Charu Majumdar born?",
       "options": [
         "Siliguri",
-        "Dhing",
-        "Krishnanagar",
-        "Navagam Ghed"
+        "Mumbai",
+        "Mapusa",
+        "Kanpur"
       ],
       "correct_option_index": 0,
       "question_type": "practice",
@@ -113279,7 +113280,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1067913",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "people",
@@ -113332,9 +113333,9 @@
       "air_date": null,
       "question_text": "In which place was the Indian politician Manohar Parrikar born?",
       "options": [
-        "Jamshedpur",
-        "Rode, Moga",
-        "Gopinatham",
+        "Siliguri",
+        "Rochford",
+        "Dehradun",
         "Mapusa"
       ],
       "correct_option_index": 3,
@@ -113347,7 +113348,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1391309",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "people",
@@ -113366,10 +113367,10 @@
       "air_date": null,
       "question_text": "In which place was the Indian film director Ram Gopal Varma born?",
       "options": [
-        "Ramapuram",
+        "Gopinatham",
         "Hyderabad",
-        "Gorakhpur",
-        "Bengaluru"
+        "Kolkata",
+        "Banapur"
       ],
       "correct_option_index": 1,
       "question_type": "practice",
@@ -113381,7 +113382,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1391329",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "people",
@@ -113400,9 +113401,9 @@
       "air_date": null,
       "question_text": "In which place was the Indian American mathematician Harish-Chandra born?",
       "options": [
-        "Jamshedpur",
-        "Rode, Moga",
-        "Gopinatham",
+        "Krishnanagar",
+        "Navagam Ghed",
+        "Punnayurkulam",
         "Kanpur"
       ],
       "correct_option_index": 3,
@@ -113415,7 +113416,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1585395",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "people",
@@ -113435,9 +113436,9 @@
       "question_text": "In which place was the Indian writer Manasi Pradhan born?",
       "options": [
         "Banapur",
-        "Adoor",
-        "Pauri",
-        "Dhing"
+        "Bengaluru",
+        "Jammu",
+        "Delhi"
       ],
       "correct_option_index": 0,
       "question_type": "practice",
@@ -113449,7 +113450,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q16191043",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "people",
@@ -113468,9 +113469,9 @@
       "air_date": null,
       "question_text": "In which place was the Indian actress Jannat Zubair Rahmani born?",
       "options": [
-        "Dhaka",
-        "Kolkata",
-        "Banapur",
+        "Pandaha",
+        "Jammu",
+        "Delhi",
         "Mumbai"
       ],
       "correct_option_index": 3,
@@ -113483,7 +113484,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q16200559",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "people",
@@ -113502,10 +113503,10 @@
       "air_date": null,
       "question_text": "In which place was the Indian actress Surbhi Jyoti born?",
       "options": [
-        "Punnayurkulam",
+        "Bengaluru",
         "Jalandhar",
-        "Delhi",
-        "Adoor"
+        "Prayagraj",
+        "Bilimora"
       ],
       "correct_option_index": 1,
       "question_type": "practice",
@@ -113517,7 +113518,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q16250215",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "people",
@@ -113537,9 +113538,9 @@
       "question_text": "In which place was the Indian actor Zayed Khan born?",
       "options": [
         "Mumbai",
-        "Ahilyanagar",
-        "Krishnanagar",
-        "Navagam Ghed"
+        "Jammu",
+        "Delhi",
+        "Adoor"
       ],
       "correct_option_index": 0,
       "question_type": "practice",
@@ -113551,7 +113552,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q167829",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "people",
@@ -113604,10 +113605,10 @@
       "air_date": null,
       "question_text": "In which place was Margaret Alva born?",
       "options": [
-        "Bengaluru",
+        "Gopinatham",
         "Mangaluru",
-        "Prayagraj",
-        "Bilimora"
+        "Kolkata",
+        "Banapur"
       ],
       "correct_option_index": 1,
       "question_type": "practice",
@@ -113619,7 +113620,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1897029",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "people",
@@ -113638,10 +113639,10 @@
       "air_date": null,
       "question_text": "In which place was the Indian actor Soumitra Chatterjee born?",
       "options": [
-        "Gorakhpur",
+        "Ahilyanagar",
         "Krishnanagar",
-        "Bengaluru",
-        "Prayagraj"
+        "Jamshedpur",
+        "Rode, Moga"
       ],
       "correct_option_index": 1,
       "question_type": "practice",
@@ -113653,7 +113654,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1968297",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "people",
@@ -113672,10 +113673,10 @@
       "air_date": null,
       "question_text": "In which place was the Indian television actress Pratyusha Banerjee born?",
       "options": [
-        "Gangtok",
+        "Kanpur",
         "Jamshedpur",
-        "Bapatla",
-        "Mumbai"
+        "Dhaka",
+        "Alwar"
       ],
       "correct_option_index": 1,
       "question_type": "practice",
@@ -113687,7 +113688,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q2003575",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "people",
@@ -113706,10 +113707,10 @@
       "air_date": null,
       "question_text": "In which place was the Indian actress Sakshi Tanwar born?",
       "options": [
-        "Dhaka",
+        "Punnayurkulam",
         "Alwar",
-        "Patna",
-        "Jammu"
+        "South Queensferry",
+        "Dhaka"
       ],
       "correct_option_index": 1,
       "question_type": "practice",
@@ -113721,7 +113722,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q2003940",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "people",
@@ -113740,9 +113741,9 @@
       "air_date": null,
       "question_text": "In which place was the Indian actor Aftab Shivdasani born?",
       "options": [
-        "Bharuch",
-        "Patna",
-        "Pandaha",
+        "Hyderabad",
+        "Jalandhar",
+        "Mangaluru",
         "Mumbai"
       ],
       "correct_option_index": 3,
@@ -113755,7 +113756,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q2362968",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "people",
@@ -113809,9 +113810,9 @@
       "question_text": "In which place was the Indian physician Rukhmabai born?",
       "options": [
         "Mumbai",
-        "Jammu",
-        "Delhi",
-        "Adoor"
+        "Gorakhpur",
+        "Bengaluru",
+        "Prayagraj"
       ],
       "correct_option_index": 0,
       "question_type": "practice",
@@ -113823,7 +113824,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q24939367",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "people",
@@ -113842,10 +113843,10 @@
       "air_date": null,
       "question_text": "In which place was the Indian cricketer Ravindra Jadeja born?",
       "options": [
-        "Kolkata",
+        "New Delhi",
         "Navagam Ghed",
-        "Banapur",
-        "Bharuch"
+        "Hyderabad",
+        "Jalandhar"
       ],
       "correct_option_index": 1,
       "question_type": "practice",
@@ -113857,7 +113858,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q2721457",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "people",
@@ -113876,10 +113877,10 @@
       "air_date": null,
       "question_text": "In which place was the Indian administrator Yashwant Sinha born?",
       "options": [
-        "Siliguri",
-        "Rochford",
+        "Prayagraj",
+        "Jamshedpur",
         "Patna",
-        "Dehradun"
+        "Rode, Moga"
       ],
       "correct_option_index": 2,
       "question_type": "practice",
@@ -113891,7 +113892,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q2723759",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "people",
@@ -113910,10 +113911,10 @@
       "air_date": null,
       "question_text": "In which place was the Indian politician Omar Abdullah born?",
       "options": [
-        "Gopinatham",
+        "Mapusa",
         "Rochford",
-        "Dhaka",
-        "Alwar"
+        "Kanpur",
+        "Jamshedpur"
       ],
       "correct_option_index": 1,
       "question_type": "practice",
@@ -113925,7 +113926,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q2745305",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "people",
@@ -113944,9 +113945,9 @@
       "air_date": null,
       "question_text": "In which place was the Indian film actor Akkineni Nageswara Rao born?",
       "options": [
-        "Kolkata",
-        "Banapur",
-        "Bharuch",
+        "Adoor",
+        "Pauri",
+        "Dhing",
         "Ramapuram"
       ],
       "correct_option_index": 3,
@@ -113959,7 +113960,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q278980",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "people",
@@ -113978,10 +113979,10 @@
       "air_date": null,
       "question_text": "In which place was the Indian filmmaker Anurag Kashyap born?",
       "options": [
-        "Rochford",
-        "Rode, Moga",
+        "Mangaluru",
+        "Karnataka",
         "Gorakhpur",
-        "Dehradun"
+        "Ramapuram"
       ],
       "correct_option_index": 2,
       "question_type": "practice",
@@ -113993,7 +113994,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q2839609",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "people",
@@ -114012,10 +114013,10 @@
       "air_date": null,
       "question_text": "In which place was the former Indian cricketer Anil Kumble born?",
       "options": [
-        "Bilimora",
+        "Gorakhpur",
         "Bengaluru",
-        "Siliguri",
-        "Jamshedpur"
+        "Prayagraj",
+        "Bilimora"
       ],
       "correct_option_index": 1,
       "question_type": "practice",
@@ -114027,7 +114028,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q2849991",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "people",
@@ -114080,9 +114081,9 @@
       "air_date": null,
       "question_text": "In which place was the British politician Victor Hope, 2nd Marquess of Linlithgow born?",
       "options": [
-        "Bengaluru",
-        "Prayagraj",
-        "Bilimora",
+        "Jamshedpur",
+        "Rode, Moga",
+        "Gopinatham",
         "South Queensferry"
       ],
       "correct_option_index": 3,
@@ -114095,7 +114096,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q2914941",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "people",
@@ -114149,9 +114150,9 @@
       "question_text": "In which place was the Indian Buddhist scholar Rahul Sankrityayan born?",
       "options": [
         "Pandaha",
-        "Dehradun",
-        "Khagaria",
-        "Dhaka"
+        "Adoor",
+        "Pauri",
+        "Dhing"
       ],
       "correct_option_index": 0,
       "question_type": "practice",
@@ -114163,7 +114164,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q3351937",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "people",
@@ -114216,10 +114217,10 @@
       "air_date": null,
       "question_text": "In which place was the Indian actor Vidyut Jammwal born?",
       "options": [
-        "Adoor",
+        "Gangtok",
         "Jammu",
-        "Pauri",
-        "Dhing"
+        "Bilimora",
+        "Siliguri"
       ],
       "correct_option_index": 1,
       "question_type": "practice",
@@ -114231,7 +114232,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q3557842",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "people",
@@ -114250,10 +114251,10 @@
       "air_date": null,
       "question_text": "In which place was the Indian writer Balamani Amma born?",
       "options": [
-        "New Delhi",
+        "Rochford",
         "Punnayurkulam",
-        "Hyderabad",
-        "Jalandhar"
+        "Dehradun",
+        "Kolkata"
       ],
       "correct_option_index": 1,
       "question_type": "practice",
@@ -114265,7 +114266,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q3595448",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "people",
@@ -114299,7 +114300,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q3634230",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "people",
@@ -114318,10 +114319,10 @@
       "air_date": null,
       "question_text": "In which place was the Indian film director Adoor Gopalakrishnan born?",
       "options": [
-        "South Queensferry",
-        "Dhaka",
+        "Prayagraj",
+        "Jamshedpur",
         "Adoor",
-        "Alwar"
+        "Rode, Moga"
       ],
       "correct_option_index": 2,
       "question_type": "practice",
@@ -114333,7 +114334,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q366242",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "people",
@@ -114387,9 +114388,9 @@
       "question_text": "In which country is the UNESCO World Heritage Site “Lorsch Abbey” located?",
       "options": [
         "Madagascar",
-        "Peru",
+        "El Salvador",
         "Germany",
-        "Switzerland"
+        "Philippines"
       ],
       "correct_option_index": 2,
       "question_type": "practice",
@@ -114401,7 +114402,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q157550",
-      "source_accessed_at": "2026-12-12",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "world",
         "heritage",
@@ -114421,9 +114422,9 @@
       "question_text": "In which country is the UNESCO World Heritage Site “Skogskyrkogården” located?",
       "options": [
         "Sweden",
-        "Sri Lanka",
         "Madagascar",
-        "Switzerland"
+        "El Salvador",
+        "Philippines"
       ],
       "correct_option_index": 0,
       "question_type": "practice",
@@ -114435,7 +114436,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q213988",
-      "source_accessed_at": "2026-12-12",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "world",
         "heritage",
@@ -114491,7 +114492,7 @@
         "Serbia",
         "Sweden",
         "Canada",
-        "Panama"
+        "Malta"
       ],
       "correct_option_index": 2,
       "question_type": "practice",
@@ -114503,7 +114504,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q289466",
-      "source_accessed_at": "2026-12-12",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "world",
         "heritage",
@@ -114522,10 +114523,10 @@
       "air_date": null,
       "question_text": "In which country is the UNESCO World Heritage Site “Brú na Bóinne” located?",
       "options": [
-        "Serbia",
-        "Sweden",
-        "Canada",
-        "Ireland"
+        "Netherlands",
+        "Kyrgyzstan",
+        "Madagascar",
+        "Republic of Ireland"
       ],
       "correct_option_index": 3,
       "question_type": "practice",
@@ -114537,7 +114538,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q339489",
-      "source_accessed_at": "2026-12-12",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "world",
         "heritage",
@@ -114545,7 +114546,7 @@
       ],
       "language_original": "en",
       "translation_status": "not required",
-      "explanation": "Wikidata locates Brú na Bóinne in Ireland.",
+      "explanation": "Wikidata locates Brú na Bóinne in Republic of Ireland.",
       "provenance_status": "Wikidata structured fact; options generated from same-type facts; answer not independently verified"
     },
     {
@@ -114693,9 +114694,9 @@
       "question_text": "In which country is the UNESCO World Heritage Site “Dazu Rock Carvings” located?",
       "options": [
         "People's Republic of China",
-        "Ireland",
-        "Algeria",
-        "Serbia"
+        "Belgium",
+        "Jamaica",
+        "Ukraine"
       ],
       "correct_option_index": 0,
       "question_type": "practice",
@@ -114707,7 +114708,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q651278",
-      "source_accessed_at": "2026-12-12",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "world",
         "heritage",
@@ -115183,7 +115184,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q4770968",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "people",
@@ -115202,10 +115203,10 @@
       "air_date": null,
       "question_text": "In which place was the Indian television actress Asha Negi born?",
       "options": [
-        "Chandigarh",
+        "Gopinatham",
         "Dehradun",
-        "Imphal",
-        "Manama"
+        "Dhaka",
+        "Alwar"
       ],
       "correct_option_index": 1,
       "question_type": "practice",
@@ -115217,7 +115218,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q4804507",
-      "source_accessed_at": "2026-12-18",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "people",
@@ -115236,10 +115237,10 @@
       "air_date": null,
       "question_text": "In which place was the India's 1st Chief of Defence Staff Bipin Rawat born?",
       "options": [
-        "Aligarh",
+        "Bengaluru",
         "Pauri",
-        "Chennai",
-        "Dehradun"
+        "Prayagraj",
+        "Jamshedpur"
       ],
       "correct_option_index": 1,
       "question_type": "practice",
@@ -115251,7 +115252,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q4915447",
-      "source_accessed_at": "2026-12-18",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "people",
@@ -115270,9 +115271,9 @@
       "air_date": null,
       "question_text": "In which place was the Indian chess grandmaster Parimarjan Negi born?",
       "options": [
-        "Cannes",
-        "Imphal",
-        "Manama",
+        "Krishnanagar",
+        "Navagam Ghed",
+        "Dhaka",
         "New Delhi"
       ],
       "correct_option_index": 3,
@@ -115285,7 +115286,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q500436",
-      "source_accessed_at": "2026-12-18",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "people",
@@ -115304,9 +115305,9 @@
       "air_date": null,
       "question_text": "In which place was the Indian sprinter Hima Das born?",
       "options": [
-        "Azamgarh",
-        "New Delhi",
-        "Tikamgarh",
+        "Jamshedpur",
+        "Rode, Moga",
+        "Gopinatham",
         "Dhing"
       ],
       "correct_option_index": 3,
@@ -115319,7 +115320,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q51876537",
-      "source_accessed_at": "2026-12-18",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "people",
@@ -115406,10 +115407,10 @@
       "air_date": null,
       "question_text": "In which place was the former Indian cricketer Sourav Ganguly born?",
       "options": [
-        "Aligarh",
-        "Chennai",
+        "Ramapuram",
+        "Gorakhpur",
         "Kolkata",
-        "Dehradun"
+        "Bengaluru"
       ],
       "correct_option_index": 2,
       "question_type": "practice",
@@ -115421,7 +115422,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q561487",
-      "source_accessed_at": "2026-12-18",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "people",
@@ -115475,9 +115476,9 @@
       "question_text": "In which place was the King of Sikkim Palden Thondup Namgyal born?",
       "options": [
         "Gangtok",
-        "Jamshedpur",
-        "Rajahmundry",
-        "Thiruvananthapuram"
+        "Bilimora",
+        "Siliguri",
+        "Mapusa"
       ],
       "correct_option_index": 0,
       "question_type": "practice",
@@ -115489,7 +115490,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q584660",
-      "source_accessed_at": "2026-12-18",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "people",
@@ -115849,9 +115850,9 @@
       "question_text": "In which place was the Indian dancer Sudha Chandran born?",
       "options": [
         "Mumbai",
-        "Faridabad",
-        "Hirekodige",
-        "Thalassery"
+        "Rode, Moga",
+        "Gopinatham",
+        "Ahilyanagar"
       ],
       "correct_option_index": 0,
       "question_type": "practice",
@@ -115883,9 +115884,9 @@
       "question_text": "In which place was the Indian actress Shahana Goswami born?",
       "options": [
         "New Delhi",
-        "South Queensferry",
-        "Hyderabad",
-        "Jalandhar"
+        "Gorakhpur",
+        "Bengaluru",
+        "Prayagraj"
       ],
       "correct_option_index": 0,
       "question_type": "practice",
@@ -115897,7 +115898,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q11303319",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "people",
@@ -115917,9 +115918,9 @@
       "question_text": "In which place was the child artist in Indian showbiz industry Darsheel Safary born?",
       "options": [
         "Mumbai",
-        "South Queensferry",
-        "Mapusa",
-        "Kanpur"
+        "Jammu",
+        "Delhi",
+        "Adoor"
       ],
       "correct_option_index": 0,
       "question_type": "practice",
@@ -115931,7 +115932,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1189950",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "people",
@@ -116019,9 +116020,9 @@
       "question_text": "In which place was the Indian banker Arundhati Bhattacharya born?",
       "options": [
         "Kolkata",
-        "Bharuch",
-        "Pandaha",
-        "Gangtok"
+        "Navagam Ghed",
+        "Punnayurkulam",
+        "South Queensferry"
       ],
       "correct_option_index": 0,
       "question_type": "practice",
@@ -116033,7 +116034,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q15071801",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "people",
@@ -116256,10 +116257,10 @@
       "air_date": null,
       "question_text": "In which place was the environmentalist from India Saalumarada Thimmakka born?",
       "options": [
-        "Siliguri",
-        "Jamshedpur",
+        "Prayagraj",
+        "Bilimora",
         "Karnataka",
-        "Rochford"
+        "Siliguri"
       ],
       "correct_option_index": 2,
       "question_type": "practice",
@@ -116271,7 +116272,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q22073991",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "people",
@@ -116392,9 +116393,9 @@
       "air_date": null,
       "question_text": "In which place was the Indian actress Rati Agnihotri born?",
       "options": [
-        "Ramapuram",
-        "Gorakhpur",
-        "Bengaluru",
+        "Banapur",
+        "Alwar",
+        "Bharuch",
         "Mumbai"
       ],
       "correct_option_index": 3,
@@ -116407,7 +116408,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q2575841",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "people",
@@ -116664,10 +116665,10 @@
       "air_date": null,
       "question_text": "In which country is the UNESCO World Heritage Site “Tubbataha Reef” located?",
       "options": [
-        "Portugal",
-        "Bulgaria",
+        "Canada",
+        "Malta",
         "Philippines",
-        "Colombia"
+        "India"
       ],
       "correct_option_index": 2,
       "question_type": "practice",
@@ -116679,7 +116680,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q927108",
-      "source_accessed_at": "2026-12-12",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "world",
         "heritage",
@@ -116834,10 +116835,10 @@
       "air_date": null,
       "question_text": "In which country is the UNESCO World Heritage Site “Santiniketan” located?",
       "options": [
-        "Panama",
-        "Sweden",
+        "Republic of Ireland",
+        "People's Republic of China",
         "India",
-        "Cuba"
+        "Malta"
       ],
       "correct_option_index": 2,
       "question_type": "practice",
@@ -116849,7 +116850,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1026431",
-      "source_accessed_at": "2026-12-12",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "world",
         "heritage",
@@ -116868,10 +116869,10 @@
       "air_date": null,
       "question_text": "In which country is the UNESCO World Heritage Site “Bahla Fort” located?",
       "options": [
-        "Switzerland",
+        "Philippines",
         "Netherlands",
         "Oman",
-        "Philippines"
+        "Saudi Arabia"
       ],
       "correct_option_index": 2,
       "question_type": "practice",
@@ -116883,7 +116884,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1408909",
-      "source_accessed_at": "2026-12-12",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "world",
         "heritage",
@@ -117004,9 +117005,9 @@
       "air_date": null,
       "question_text": "In which country is the UNESCO World Heritage Site “Old Town of Lviv” located?",
       "options": [
-        "Vietnam",
         "Germany",
-        "Panama",
+        "Belgium",
+        "Jamaica",
         "Ukraine"
       ],
       "correct_option_index": 3,
@@ -117019,7 +117020,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q2592613",
-      "source_accessed_at": "2026-12-12",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "world",
         "heritage",
@@ -117141,9 +117142,9 @@
       "question_text": "In which place was the Indian actress Tina Ambani born?",
       "options": [
         "Mumbai",
-        "Patna",
-        "Pandaha",
-        "Jammu"
+        "Jalandhar",
+        "Mangaluru",
+        "Karnataka"
       ],
       "correct_option_index": 0,
       "question_type": "practice",
@@ -117155,7 +117156,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q2721694",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "people",
@@ -117684,10 +117685,10 @@
       "air_date": null,
       "question_text": "In which place was the Indian Muslim regent Chand Bibi born?",
       "options": [
-        "Kolkata",
+        "Hyderabad",
         "Ahilyanagar",
-        "Banapur",
-        "Bharuch"
+        "Jalandhar",
+        "Mangaluru"
       ],
       "correct_option_index": 1,
       "question_type": "practice",
@@ -117699,7 +117700,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q468192",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "people",
@@ -117820,10 +117821,10 @@
       "air_date": null,
       "question_text": "In which place was Veerappan born?",
       "options": [
-        "Manama",
+        "Dhing",
         "Gopinatham",
-        "Almora",
-        "Saifai"
+        "South Queensferry",
+        "Jamshedpur"
       ],
       "correct_option_index": 1,
       "question_type": "practice",
@@ -117835,7 +117836,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q555252",
-      "source_accessed_at": "2026-12-18",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "people",
@@ -118433,9 +118434,9 @@
       "question_text": "In which place was the film director Mehboob Khan born?",
       "options": [
         "Bilimora",
-        "Dhaka",
-        "Pune",
-        "Moga"
+        "Ahilyanagar",
+        "Pauri",
+        "Dhing"
       ],
       "correct_option_index": 0,
       "question_type": "practice",
@@ -119282,10 +119283,10 @@
       "air_date": null,
       "question_text": "In which country is the UNESCO World Heritage Site “Al-Ahsa Oasis” located?",
       "options": [
+        "Madagascar",
         "United Kingdom",
-        "Sri Lanka",
         "Saudi Arabia",
-        "Thailand"
+        "Colombia"
       ],
       "correct_option_index": 2,
       "question_type": "practice",
@@ -119297,7 +119298,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q311341",
-      "source_accessed_at": "2026-12-12",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "world",
         "heritage",
@@ -119555,9 +119556,9 @@
       "question_text": "In which place was the Indian independence movement activist Kanaiyalal Maneklal Munshi born?",
       "options": [
         "Bharuch",
-        "Hyderabad",
-        "Jalandhar",
-        "Mangaluru"
+        "Rochford",
+        "Dehradun",
+        "Dhaka"
       ],
       "correct_option_index": 0,
       "question_type": "practice",
@@ -119569,7 +119570,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q2721812",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "people",
@@ -120949,9 +120950,9 @@
       "question_text": "In which country is the UNESCO World Heritage Site “Rani ki Vav” located?",
       "options": [
         "India",
-        "Philippines",
         "Saudi Arabia",
-        "United Kingdom"
+        "United Kingdom",
+        "Republic of Ireland"
       ],
       "correct_option_index": 0,
       "question_type": "practice",
@@ -120963,7 +120964,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q7293002",
-      "source_accessed_at": "2026-12-12",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "world",
         "heritage",
@@ -134855,9 +134856,9 @@
       "air_date": null,
       "question_text": "Who directed the Indian film “Saat Hindustani”?",
       "options": [
-        "Satyajit Ray",
-        "Sanjay Gupta",
-        "Mahesh Bhatt",
+        "Lokesh Kanagaraj",
+        "K. S. Adhiyaman",
+        "Ram Gopal Varma",
         "Khwaja Ahmad Abbas"
       ],
       "correct_option_index": 3,
@@ -134870,7 +134871,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q1378528",
-      "source_accessed_at": "2026-12-20",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "film",
@@ -134992,9 +134993,9 @@
       "question_text": "In which Indian state or union territory is “Nakula Sahadeva Ratha” located?",
       "options": [
         "Tamil Nadu",
-        "Bihar",
-        "Himachal Pradesh",
-        "Goa"
+        "Karnataka",
+        "Kerala",
+        "Odisha"
       ],
       "correct_option_index": 0,
       "question_type": "practice",
@@ -135210,7 +135211,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q28840013",
-      "source_accessed_at": "2026-12-22",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "athlete",
@@ -135674,9 +135675,9 @@
       "question_text": "Which of these people was awarded the Nobel Prize in Physiology or Medicine in 2026?",
       "options": [
         "Georg Nagel",
-        "Omar M. Yaghi",
-        "Francis Halzen",
-        "Kensō Soai"
+        "John Clarke",
+        "Kensō Soai",
+        "Henri B. Kagan"
       ],
       "correct_option_index": 0,
       "question_type": "practice",
@@ -135882,7 +135883,7 @@
         "Francis Halzen",
         "Georg Nagel",
         "Kensō Soai",
-        "John Clarke"
+        "Michel Devoret"
       ],
       "correct_option_index": 2,
       "question_type": "practice",
@@ -135915,9 +135916,9 @@
       "question_text": "Which of these people was awarded the Nobel Prize in Chemistry in 2026?",
       "options": [
         "Henri B. Kagan",
-        "John Clarke",
         "Michel Devoret",
-        "John M. Martinis"
+        "John M. Martinis",
+        "John Clarke"
       ],
       "correct_option_index": 0,
       "question_type": "practice",
@@ -135964,7 +135965,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q27942237",
-      "source_accessed_at": "2026-12-22",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "athlete",
@@ -136494,10 +136495,10 @@
       "air_date": null,
       "question_text": "With which sport is Avani Lekhara associated?",
       "options": [
-        "basketball",
+        "archery",
         "shooting sports",
-        "volleyball",
-        "badminton"
+        "chess",
+        "field hockey"
       ],
       "correct_option_index": 1,
       "question_type": "practice",
@@ -136734,10 +136735,10 @@
       "air_date": null,
       "question_text": "Who directed the Indian film “Dhurandhar: The Revenge”?",
       "options": [
-        "Neeraj Ghaywan",
-        "K. S. Adhiyaman",
+        "Mastan Alibhai Burmawalla",
+        "Ketan Mehta",
         "Aditya Dhar",
-        "Ram Gopal Varma"
+        "Rajiv Mehra"
       ],
       "correct_option_index": 2,
       "question_type": "practice",
@@ -136749,7 +136750,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q137998501",
-      "source_accessed_at": "2026-12-20",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "film",
@@ -136836,9 +136837,9 @@
       "air_date": null,
       "question_text": "With which sport is Aman Sehrawat associated?",
       "options": [
-        "competitive swimming",
         "association football",
         "shooting sports",
+        "field hockey",
         "freestyle wrestling"
       ],
       "correct_option_index": 3,
@@ -138417,7 +138418,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q781",
-      "source_accessed_at": "2026-12-21",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "world",
         "country",
@@ -138606,9 +138607,9 @@
       "air_date": null,
       "question_text": "In which country is the UNESCO World Heritage Site “Schokland” located?",
       "options": [
+        "Algeria",
         "Serbia",
         "Sweden",
-        "Canada",
         "Netherlands"
       ],
       "correct_option_index": 3,
@@ -138621,7 +138622,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q140869527",
-      "source_accessed_at": "2026-12-12",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "world",
         "heritage",
@@ -138640,10 +138641,10 @@
       "air_date": null,
       "question_text": "In which place was the Indian social activist Sunitha Krishnan born?",
       "options": [
-        "Durg",
-        "Thiruvananthapuram",
+        "Mangaluru",
+        "Karnataka",
         "Bengaluru",
-        "Shravasti"
+        "Ramapuram"
       ],
       "correct_option_index": 2,
       "question_type": "practice",
@@ -138655,7 +138656,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q3530114",
-      "source_accessed_at": "2026-12-13",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "people",
@@ -138947,10 +138948,10 @@
       "air_date": null,
       "question_text": "In which place was Sant Jarnail Singh Bhindranwale born?",
       "options": [
-        "Bengaluru",
-        "Prayagraj",
+        "Ahilyanagar",
+        "Bilimora",
         "Rode, Moga",
-        "Ahilyanagar"
+        "Siliguri"
       ],
       "correct_option_index": 2,
       "question_type": "practice",
@@ -138962,7 +138963,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q358874",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "people",
@@ -138981,9 +138982,9 @@
       "air_date": null,
       "question_text": "In which place was the Indian Hindi poet Subhadra Kumari Chauhan born?",
       "options": [
-        "Ahilyanagar",
-        "Gangtok",
-        "Bapatla",
+        "Bilimora",
+        "Siliguri",
+        "Jamshedpur",
         "Prayagraj"
       ],
       "correct_option_index": 3,
@@ -138996,7 +138997,7 @@
       "source": "Wikidata structured facts",
       "source_schema_version": 5,
       "source_url": "http://www.wikidata.org/entity/Q3635834",
-      "source_accessed_at": "2026-12-17",
+      "source_accessed_at": "2026-12-23",
       "tags": [
         "india",
         "people",
@@ -139414,6 +139415,40 @@
       "language_original": "en",
       "translation_status": "not required",
       "explanation": "Wikidata associates Yogeshwar Dutt with freestyle wrestling.",
+      "provenance_status": "Wikidata structured fact; options generated from same-type facts; answer not independently verified"
+    },
+    {
+      "id": "wd-india-film-director-Q227520",
+      "canonical_key": "wd-india-film-director-Q227520",
+      "season": null,
+      "episode": null,
+      "air_date": null,
+      "question_text": "Who directed the Indian film “36 China Town”?",
+      "options": [
+        "Anees Bazmee",
+        "Mastan Alibhai Burmawalla",
+        "Ketan Mehta",
+        "Rajiv Mehra"
+      ],
+      "correct_option_index": 1,
+      "question_type": "practice",
+      "category": "Cinema (Bollywood)",
+      "subcategory": "india-film-director",
+      "question_shape": "lookup",
+      "difficulty_tier": "Tier 2",
+      "prize_level_asked_at": null,
+      "source": "Wikidata structured facts",
+      "source_schema_version": 5,
+      "source_url": "http://www.wikidata.org/entity/Q227520",
+      "source_accessed_at": "2026-12-23",
+      "tags": [
+        "india",
+        "film",
+        "director"
+      ],
+      "language_original": "en",
+      "translation_status": "not required",
+      "explanation": "Wikidata lists Mastan Alibhai Burmawalla as the director of 36 China Town.",
       "provenance_status": "Wikidata structured fact; options generated from same-type facts; answer not independently verified"
     }
   ]
